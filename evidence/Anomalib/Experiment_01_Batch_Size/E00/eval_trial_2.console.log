@@ -1,0 +1,9 @@
+Seed set to 0
+2026-12-07 16:45:23,249 GPU=NVIDIA GeForce RTX 5070 Ti torch=2.11.0+cu128 CUDA=12.8 Anomalib=2.2.0
+2026-12-07 16:45:23,259 Initializing Patchcore model.
+/home/user/AI_Projects/Industrial_Anomaly_Detection/.venvs/anomalib-patchcore/lib/python3.12/site-packages/lightning/pytorch/utilities/parsing.py:213: Attribute 'pre_processor' is an instance of `nn.Module` and is already saved during checkpointing. It is recommended to ignore them using `self.save_hyperparameters(ignore=['pre_processor'])`.
+2026-12-07 16:45:24,027 Reused checkpoint results/Anomalib/Bottle_PatchCore_Baseline_Verified/patchcore.pt
+2026-12-07 16:45:25,739 Test predictions: 32/83
+2026-12-07 16:45:25,998 Test predictions: 64/83
+2026-12-07 16:45:26,159 Test predictions: 83/83
+2026-12-07 16:45:57,187 Results: {'image_auroc': 1.0, 'pixel_auroc': 0.9840633024502229, 'aupro_30': 0.9397236704826355, 'fit_seconds': None, 'inference_seconds': 2.019597390999934, 'seconds_per_image': 0.024332498686746192, 'images_per_second': 41.09730007073609, 'metric_seconds': 29.398000326999863, 'fit_peak_gpu_allocated_mib': None, 'inference_peak_gpu_allocated_mib': 5903.353515625}

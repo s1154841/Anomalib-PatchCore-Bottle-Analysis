@@ -1,0 +1,4 @@
+experiment_id,backbone,patches_per_image,vector_dimensions,coreset_input,coreset_output,projection_dimensions,bank_mib,distance_query_rows,distance_gib,gpu,gpu_free_bytes,gpu_total_bytes
+E00,wide_resnet50_2,1024,1536,214016,21401,303,125.396484375,32768,2.6124267578125,NVIDIA GeForce RTX 5070 Ti,15249440768,17066033152
+E14,resnet18,1024,384,214016,21401,303,31.34912109375,32768,2.6124267578125,NVIDIA GeForce RTX 5070 Ti,15343812608,17066033152
+E15,resnet50,1024,1536,214016,21401,303,125.396484375,32768,2.6124267578125,NVIDIA GeForce RTX 5070 Ti,15490613248,17066033152

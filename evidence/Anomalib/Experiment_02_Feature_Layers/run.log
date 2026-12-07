@@ -1,0 +1,49 @@
+E00 ('layer2', 'layer3') 32 1024 1536 21401 2.612 GiB
+E00 ('layer2', 'layer3') 2 1024 1536 21401 0.163 GiB
+E07 ('layer2',) 32 1024 512 21401 2.612 GiB
+E07 ('layer2',) 2 1024 512 21401 0.163 GiB
+E08 ('layer3',) 32 256 1024 5350 0.163 GiB
+E08 ('layer3',) 2 256 1024 5350 0.010 GiB
+E09 ('layer1', 'layer2') 32 4096 768 85606 41.800 GiB
+E09 ('layer1', 'layer2') 2 4096 768 85606 2.612 GiB
+E10 ('layer3', 'layer4') 32 256 3072 5350 0.163 GiB
+E10 ('layer3', 'layer4') 2 256 3072 5350 0.010 GiB
+Batch 32 E07 trial 1
+Batch 32 E07 trial 2
+Batch 32 E07 trial 3
+Batch 32 E08 trial 1
+Batch 32 E08 trial 2
+Batch 32 E08 trial 3
+Batch 32 E10 trial 1
+Batch 32 E10 trial 2
+Batch 32 E10 trial 3
+Batch 32 E00 trial 1
+Batch 32 E00 trial 2
+Batch 32 E00 trial 3
+Batch 32 E09 skipped: preflight proves one distance matrix exceeds GPU capacity.
+Batch 2 E07 trial 1
+Batch 2 E07 trial 2
+Batch 2 E07 trial 3
+Batch 2 E08 trial 1
+Batch 2 E08 trial 2
+Batch 2 E08 trial 3
+Batch 2 E10 trial 1
+Batch 2 E10 trial 2
+Batch 2 E10 trial 3
+Batch 2 E00 trial 1
+Batch 2 E00 trial 2
+Batch 2 E00 trial 3
+Batch 2 E09 trial 1
+Batch 2 E09 trial 2
+Batch 2 E09 trial 3
+GPU sweep complete
+Per-defect metrics for batch 32 E00 trial 1
+Per-defect metrics for batch 32 E07 trial 1
+Per-defect metrics for batch 32 E08 trial 1
+Per-defect metrics for batch 32 E10 trial 1
+Per-defect metrics for batch 2 E00 trial 1
+Per-defect metrics for batch 2 E07 trial 1
+Per-defect metrics for batch 2 E08 trial 1
+Per-defect metrics for batch 2 E09 trial 1
+Per-defect metrics for batch 2 E10 trial 1
+Verified and summarized 27 successful trials.

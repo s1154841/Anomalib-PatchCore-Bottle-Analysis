@@ -1,0 +1,2 @@
+image_auroc,pixel_auroc,aupro_30,fit_seconds,inference_seconds,seconds_per_image,images_per_second,metric_seconds,fit_peak_gpu_allocated_mib,inference_peak_gpu_allocated_mib
+1.0,0.9840633024502229,0.9397236704826355,23.991840198999853,1.6885792729990499,0.02034432859035,49.153747962679574,28.58719376999943,2605.02099609375,5902.75

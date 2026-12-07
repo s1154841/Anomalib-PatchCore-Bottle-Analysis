@@ -1,0 +1,54 @@
+{
+  "E00": {
+    "train_batch_size": 32,
+    "feature_rows": 214016,
+    "features_max_abs_delta_vs_e00": 0.0,
+    "features_mean_abs_delta_vs_e00": 0.0,
+    "different_feature_values": 0,
+    "python_rng_after_extraction": "46f264538534643a886ab78f16bc37e702ec6d58f1c40cc2c2c5607abc7b3900",
+    "numpy_rng_after_extraction": "604c57f7f3bd2675e194fa03d0b679deddf0a6b806b0eabdf13bf164af83b200",
+    "cpu_rng_after_extraction": "9b5b2fdc479b0a31756ad564cfaa606f8458205b666106520fea01c76c19b4f6",
+    "cuda_rng_after_extraction": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "shared_selected_patches_with_e00": 21401,
+    "same_selection_order_as_e00": true
+  },
+  "E01": {
+    "train_batch_size": 4,
+    "feature_rows": 214016,
+    "features_max_abs_delta_vs_e00": 0.13766050338745117,
+    "features_mean_abs_delta_vs_e00": 0.0002522659370849694,
+    "different_feature_values": 250196094,
+    "python_rng_after_extraction": "46f264538534643a886ab78f16bc37e702ec6d58f1c40cc2c2c5607abc7b3900",
+    "numpy_rng_after_extraction": "604c57f7f3bd2675e194fa03d0b679deddf0a6b806b0eabdf13bf164af83b200",
+    "cpu_rng_after_extraction": "9b5b2fdc479b0a31756ad564cfaa606f8458205b666106520fea01c76c19b4f6",
+    "cuda_rng_after_extraction": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "shared_selected_patches_with_e00": 16099,
+    "same_selection_order_as_e00": false
+  },
+  "E02": {
+    "train_batch_size": 8,
+    "feature_rows": 214016,
+    "features_max_abs_delta_vs_e00": 0.13766050338745117,
+    "features_mean_abs_delta_vs_e00": 0.000249713582043781,
+    "different_feature_values": 249814242,
+    "python_rng_after_extraction": "46f264538534643a886ab78f16bc37e702ec6d58f1c40cc2c2c5607abc7b3900",
+    "numpy_rng_after_extraction": "604c57f7f3bd2675e194fa03d0b679deddf0a6b806b0eabdf13bf164af83b200",
+    "cpu_rng_after_extraction": "9b5b2fdc479b0a31756ad564cfaa606f8458205b666106520fea01c76c19b4f6",
+    "cuda_rng_after_extraction": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "shared_selected_patches_with_e00": 20244,
+    "same_selection_order_as_e00": false
+  },
+  "E03": {
+    "train_batch_size": 16,
+    "feature_rows": 214016,
+    "features_max_abs_delta_vs_e00": 0.13766050338745117,
+    "features_mean_abs_delta_vs_e00": 0.000239411015046409,
+    "different_feature_values": 231047996,
+    "python_rng_after_extraction": "46f264538534643a886ab78f16bc37e702ec6d58f1c40cc2c2c5607abc7b3900",
+    "numpy_rng_after_extraction": "604c57f7f3bd2675e194fa03d0b679deddf0a6b806b0eabdf13bf164af83b200",
+    "cpu_rng_after_extraction": "9b5b2fdc479b0a31756ad564cfaa606f8458205b666106520fea01c76c19b4f6",
+    "cuda_rng_after_extraction": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "shared_selected_patches_with_e00": 19938,
+    "same_selection_order_as_e00": false
+  }
+}

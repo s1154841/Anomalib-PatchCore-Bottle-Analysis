@@ -1,0 +1,20 @@
+Seed set to 0
+2026-12-07 17:00:21,049 GPU=NVIDIA GeForce RTX 5070 Ti torch=2.11.0+cu128 CUDA=12.8 Anomalib=2.2.0
+2026-12-07 17:00:21,060 Initializing Patchcore model.
+/home/user/AI_Projects/Industrial_Anomaly_Detection/.venvs/anomalib-patchcore/lib/python3.12/site-packages/lightning/pytorch/utilities/parsing.py:213: Attribute 'pre_processor' is an instance of `nn.Module` and is already saved during checkpointing. It is recommended to ignore them using `self.save_hyperparameters(ignore=['pre_processor'])`.
+2026-12-07 17:00:21,587 Loading pretrained weights from Hugging Face hub (timm/wide_resnet50_2.racm_in1k)
+2026-12-07 17:00:21,592 [timm/wide_resnet50_2.racm_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2026-12-07 17:00:21,611 Missing keys (fc.weight, fc.bias) discovered while loading pretrained weights. This is expected if model is being adapted.
+2026-12-07 17:00:23,130 Normal images embedded: 32/209
+2026-12-07 17:00:23,195 Normal images embedded: 64/209
+2026-12-07 17:00:23,294 Normal images embedded: 96/209
+2026-12-07 17:00:23,381 Normal images embedded: 128/209
+2026-12-07 17:00:23,466 Normal images embedded: 160/209
+2026-12-07 17:00:23,551 Normal images embedded: 192/209
+2026-12-07 17:00:23,639 Normal images embedded: 209/209
+2026-12-07 17:00:23,653 Applying core-set subsampling to get the embedding.
+Selecting Coreset Indices.:   0%|          | 0/5350 [00:00<?, ?it/s]Selecting Coreset Indices.:   0%|          | 1/5350 [00:00<11:25,  7.80it/s]Selecting Coreset Indices.:   5%|▌         | 277/5350 [00:00<00:03, 1457.05it/s]Selecting Coreset Indices.:  12%|█▏        | 616/5350 [00:00<00:02, 2285.48it/s]Selecting Coreset Indices.:  18%|█▊        | 969/5350 [00:00<00:01, 2756.48it/s]Selecting Coreset Indices.:  25%|██▍       | 1323/5350 [00:00<00:01, 3030.34it/s]Selecting Coreset Indices.:  32%|███▏      | 1693/5350 [00:00<00:01, 3251.58it/s]Selecting Coreset Indices.:  38%|███▊      | 2039/5350 [00:00<00:00, 3317.56it/s]Selecting Coreset Indices.:  45%|████▍     | 2388/5350 [00:00<00:00, 3369.61it/s]Selecting Coreset Indices.:  51%|█████▏    | 2747/5350 [00:00<00:00, 3437.44it/s]Selecting Coreset Indices.:  58%|█████▊    | 3101/5350 [00:01<00:00, 3467.75it/s]Selecting Coreset Indices.:  64%|██████▍   | 3449/5350 [00:01<00:00, 3435.99it/s]Selecting Coreset Indices.:  71%|███████   | 3801/5350 [00:01<00:00, 3458.74it/s]Selecting Coreset Indices.:  78%|███████▊  | 4157/5350 [00:01<00:00, 3488.42it/s]Selecting Coreset Indices.:  84%|████████▍ | 4507/5350 [00:01<00:00, 3483.51it/s]Selecting Coreset Indices.:  91%|█████████ | 4856/5350 [00:01<00:00, 3472.54it/s]Selecting Coreset Indices.:  97%|█████████▋| 5215/5350 [00:01<00:00, 3506.29it/s]Selecting Coreset Indices.: 100%|██████████| 5350/5350 [00:01<00:00, 3192.79it/s]
+2026-12-07 17:00:26,813 Test predictions: 32/83
+2026-12-07 17:00:26,977 Test predictions: 64/83
+2026-12-07 17:00:27,078 Test predictions: 83/83
+2026-12-07 17:00:57,726 Results: {'image_auroc': 1.0, 'pixel_auroc': 0.975792460196989, 'aupro_30': 0.8850229382514954, 'fit_seconds': 3.615549357999953, 'inference_seconds': 1.443816452000192, 'seconds_per_image': 0.017395378939761348, 'images_per_second': 57.48653153592751, 'metric_seconds': 29.041785696999796, 'fit_peak_gpu_allocated_mib': 1512.24462890625, 'inference_peak_gpu_allocated_mib': 838.4921875}

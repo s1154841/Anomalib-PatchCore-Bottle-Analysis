@@ -1,0 +1,27 @@
+Seed set to 0
+2026-12-07 16:40:19,841 GPU=NVIDIA GeForce RTX 5070 Ti torch=2.11.0+cu128 CUDA=12.8 Anomalib=2.2.0
+2026-12-07 16:40:19,851 Initializing Patchcore model.
+/home/user/AI_Projects/Industrial_Anomaly_Detection/.venvs/anomalib-patchcore/lib/python3.12/site-packages/lightning/pytorch/utilities/parsing.py:213: Attribute 'pre_processor' is an instance of `nn.Module` and is already saved during checkpointing. It is recommended to ignore them using `self.save_hyperparameters(ignore=['pre_processor'])`.
+2026-12-07 16:40:20,619 Reused checkpoint results/Anomalib/Bottle_PatchCore_Baseline_Verified/patchcore.pt
+2026-12-07 16:40:21,632 Test predictions: 4/83
+2026-12-07 16:40:21,670 Test predictions: 8/83
+2026-12-07 16:40:21,704 Test predictions: 12/83
+2026-12-07 16:40:21,738 Test predictions: 16/83
+2026-12-07 16:40:21,774 Test predictions: 20/83
+2026-12-07 16:40:21,810 Test predictions: 24/83
+2026-12-07 16:40:21,845 Test predictions: 28/83
+2026-12-07 16:40:21,881 Test predictions: 32/83
+2026-12-07 16:40:21,919 Test predictions: 36/83
+2026-12-07 16:40:21,957 Test predictions: 40/83
+2026-12-07 16:40:21,994 Test predictions: 44/83
+2026-12-07 16:40:22,033 Test predictions: 48/83
+2026-12-07 16:40:22,071 Test predictions: 52/83
+2026-12-07 16:40:22,108 Test predictions: 56/83
+2026-12-07 16:40:22,144 Test predictions: 60/83
+2026-12-07 16:40:22,179 Test predictions: 64/83
+2026-12-07 16:40:22,216 Test predictions: 68/83
+2026-12-07 16:40:22,252 Test predictions: 72/83
+2026-12-07 16:40:22,288 Test predictions: 76/83
+2026-12-07 16:40:22,324 Test predictions: 80/83
+2026-12-07 16:40:22,357 Test predictions: 83/83
+2026-12-07 16:40:53,580 Results: {'image_auroc': 1.0, 'pixel_auroc': 0.9840638420987097, 'aupro_30': 0.9397238492965698, 'fit_seconds': None, 'inference_seconds': 1.630095656000094, 'seconds_per_image': 0.019639706698796316, 'images_per_second': 50.91725733670393, 'metric_seconds': 29.772266185000035, 'fit_peak_gpu_allocated_mib': None, 'inference_peak_gpu_allocated_mib': 940.025390625}

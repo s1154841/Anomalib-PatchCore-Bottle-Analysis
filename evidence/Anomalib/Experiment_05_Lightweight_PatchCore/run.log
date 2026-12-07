@@ -1,0 +1,37 @@
+{'experiment_id': 'E00', 'backbone': 'wide_resnet50_2', 'layers': 'layer2+layer3', 'coreset_ratio': 0.1, 'train_batch_size': 32, 'eval_batch_size': 32, 'feature_shapes': 'layer2=1x512x32x32;layer3=1x1024x16x16', 'embedding_shape': '1x1536x32x32', 'patches_per_image': 1024, 'vector_dimensions': 1536, 'coreset_input': 214016, 'coreset_output': 21401, 'projection_dimensions': 303, 'extractor_parameters': 24862528, 'conv_macs_per_image': 11998855168, 'bank_bytes': 131487744, 'bank_mib': 125.396484375, 'distance_shape': '32768x21401', 'distance_gib': 2.6124267578125, 'gpu': 'NVIDIA GeForce RTX 5070 Ti', 'gpu_free_bytes': 15538847744, 'gpu_total_bytes': 17066033152}
+{'experiment_id': 'E16', 'backbone': 'wide_resnet50_2', 'layers': 'layer2', 'coreset_ratio': 0.1, 'train_batch_size': 32, 'eval_batch_size': 4, 'feature_shapes': 'layer2=1x512x32x32', 'embedding_shape': '1x512x32x32', 'patches_per_image': 1024, 'vector_dimensions': 512, 'coreset_input': 214016, 'coreset_output': 21401, 'projection_dimensions': 303, 'extractor_parameters': 4126528, 'conv_macs_per_image': 6495928320, 'bank_bytes': 43829248, 'bank_mib': 41.798828125, 'distance_shape': '4096x21401', 'distance_gib': 0.3265533447265625, 'gpu': 'NVIDIA GeForce RTX 5070 Ti', 'gpu_free_bytes': 15626928128, 'gpu_total_bytes': 17066033152}
+{'experiment_id': 'E17', 'backbone': 'wide_resnet50_2', 'layers': 'layer2', 'coreset_ratio': 0.05, 'train_batch_size': 32, 'eval_batch_size': 4, 'feature_shapes': 'layer2=1x512x32x32', 'embedding_shape': '1x512x32x32', 'patches_per_image': 1024, 'vector_dimensions': 512, 'coreset_input': 214016, 'coreset_output': 10700, 'projection_dimensions': 303, 'extractor_parameters': 4126528, 'conv_macs_per_image': 6495928320, 'bank_bytes': 21913600, 'bank_mib': 20.8984375, 'distance_shape': '4096x10700', 'distance_gib': 0.16326904296875, 'gpu': 'NVIDIA GeForce RTX 5070 Ti', 'gpu_free_bytes': 15626928128, 'gpu_total_bytes': 17066033152}
+{'experiment_id': 'E18', 'backbone': 'resnet18', 'layers': 'layer2', 'coreset_ratio': 0.05, 'train_batch_size': 32, 'eval_batch_size': 4, 'feature_shapes': 'layer2=1x128x32x32', 'embedding_shape': '1x128x32x32', 'patches_per_image': 1024, 'vector_dimensions': 128, 'coreset_input': 214016, 'coreset_output': 10700, 'projection_dimensions': 303, 'extractor_parameters': 683072, 'conv_macs_per_image': 1294991360, 'bank_bytes': 5478400, 'bank_mib': 5.224609375, 'distance_shape': '4096x10700', 'distance_gib': 0.16326904296875, 'gpu': 'NVIDIA GeForce RTX 5070 Ti', 'gpu_free_bytes': 15647899648, 'gpu_total_bytes': 17066033152}
+Seed 0 E00 trial 1
+Seed 0 E00 trial 2
+Seed 0 E00 trial 3
+Seed 0 E16 trial 1
+Seed 0 E16 trial 2
+Seed 0 E16 trial 3
+Seed 0 E17 trial 1
+Seed 0 E17 trial 2
+Seed 0 E17 trial 3
+Seed 0 E18 trial 1
+Seed 0 E18 trial 2
+Seed 0 E18 trial 3
+Seed 1 E00 trial 1
+Seed 1 E16 trial 1
+Seed 1 E17 trial 1
+Seed 1 E18 trial 1
+Seed 2 E00 trial 1
+Seed 2 E16 trial 1
+Seed 2 E17 trial 1
+Seed 2 E18 trial 1
+Per-defect metrics for seed 0 E00
+Per-defect metrics for seed 1 E00
+Per-defect metrics for seed 2 E00
+Per-defect metrics for seed 0 E16
+Per-defect metrics for seed 1 E16
+Per-defect metrics for seed 2 E16
+Per-defect metrics for seed 0 E17
+Per-defect metrics for seed 1 E17
+Per-defect metrics for seed 2 E17
+Per-defect metrics for seed 0 E18
+Per-defect metrics for seed 1 E18
+Per-defect metrics for seed 2 E18
+Verified 20 formal trials across 12 configuration/seed settings.

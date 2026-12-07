@@ -1,0 +1,40 @@
+{
+  "anomalib": "2.2.0",
+  "python": "3.12.16",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "seed": 2,
+  "backbone": "wide_resnet50_2",
+  "layers": [
+    "layer2"
+  ],
+  "coreset_ratio": 0.05,
+  "num_neighbors": 9,
+  "preprocessor": "Compose(\n      Resize(size=[256, 256], interpolation=InterpolationMode.BILINEAR, antialias=True)\n      Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225], inplace=False)\n)",
+  "train_batch_size": 32,
+  "eval_batch_size": 4,
+  "train_count": 209,
+  "test_counts": {
+    "broken_large": 20,
+    "broken_small": 22,
+    "contamination": 21,
+    "good": 20
+  },
+  "experiment_id": "E17",
+  "image_size": [
+    256,
+    256
+  ],
+  "checkpoint": null,
+  "pre_trained": true,
+  "workers": 4,
+  "bank_shape": [
+    10700,
+    512
+  ],
+  "bank_bytes": 21913600,
+  "bank_dtype": "torch.float32",
+  "bank_sha256": "5c66b5d29abb6a3a7dbef056aa87c35db73c54a9f71d2174ff426c63dffc8da3"
+}

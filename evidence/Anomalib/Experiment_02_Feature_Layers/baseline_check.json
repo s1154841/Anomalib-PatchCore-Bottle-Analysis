@@ -1,0 +1,7 @@
+{
+  "batch_32_e00_trial": "results/Anomalib/Experiment_02_Feature_Layers/batch_32/E00/trial_1",
+  "reference": "/home/user/AI_Projects/Industrial_Anomaly_Detection/results/Anomalib/Bottle_PatchCore_Baseline_Verified",
+  "max_abs_score_delta": 0.0,
+  "max_abs_heatmap_delta": 0.0,
+  "matches_reference": true
+}

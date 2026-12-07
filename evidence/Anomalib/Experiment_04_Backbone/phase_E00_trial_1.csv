@@ -1,0 +1,2 @@
+batch,experiment_id,trial,backbone,train_cnn_seconds,train_pool_embed_seconds,coreset_seconds,test_cnn_seconds,test_pool_embed_seconds,test_nn_seconds,test_map_seconds,projection_dimensions,test_nn_calls,bank_sha256,maximum_image_score_delta
+32,E00,1,wide_resnet50_2,0.5342855281829834,0.10145011185109615,22.63185536200035,0.09080259132385254,0.03318790392577648,0.46126374864578246,0.11033616065979004,303,6,bf6db74b42701e0d22f5e18d1c7a3b2ebf12816e9e9aad5745d98f5bfd244178,0.0

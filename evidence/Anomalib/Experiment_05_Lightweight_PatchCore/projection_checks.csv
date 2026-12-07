@@ -1,0 +1,5 @@
+experiment_id,raw_dimension,output_dimension,projection_matrix_shape
+E00,1536,303,303x1536
+E16,512,303,303x512
+E17,512,303,303x512
+E18,128,303,303x128

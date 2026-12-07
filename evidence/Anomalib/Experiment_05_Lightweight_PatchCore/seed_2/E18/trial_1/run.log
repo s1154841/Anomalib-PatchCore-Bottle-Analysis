@@ -1,0 +1,35 @@
+2026-12-07 18:49:35,291 GPU=NVIDIA GeForce RTX 5070 Ti torch=2.11.0+cu128 CUDA=12.8 Anomalib=2.2.0
+2026-12-07 18:49:35,301 Initializing Patchcore model.
+2026-12-07 18:49:35,390 Loading pretrained weights from Hugging Face hub (timm/resnet18.a1_in1k)
+2026-12-07 18:49:35,395 [timm/resnet18.a1_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2026-12-07 18:49:35,400 Missing keys (fc.weight, fc.bias) discovered while loading pretrained weights. This is expected if model is being adapted.
+2026-12-07 18:49:36,692 Normal images embedded: 32/209
+2026-12-07 18:49:36,744 Normal images embedded: 64/209
+2026-12-07 18:49:36,794 Normal images embedded: 96/209
+2026-12-07 18:49:36,846 Normal images embedded: 128/209
+2026-12-07 18:49:37,075 Normal images embedded: 160/209
+2026-12-07 18:49:37,120 Normal images embedded: 192/209
+2026-12-07 18:49:37,153 Normal images embedded: 209/209
+2026-12-07 18:49:37,167 Applying core-set subsampling to get the embedding.
+2026-12-07 18:49:49,134 Test predictions: 4/83
+2026-12-07 18:49:49,153 Test predictions: 8/83
+2026-12-07 18:49:49,170 Test predictions: 12/83
+2026-12-07 18:49:49,189 Test predictions: 16/83
+2026-12-07 18:49:49,208 Test predictions: 20/83
+2026-12-07 18:49:49,230 Test predictions: 24/83
+2026-12-07 18:49:49,249 Test predictions: 28/83
+2026-12-07 18:49:49,268 Test predictions: 32/83
+2026-12-07 18:49:49,288 Test predictions: 36/83
+2026-12-07 18:49:49,308 Test predictions: 40/83
+2026-12-07 18:49:49,328 Test predictions: 44/83
+2026-12-07 18:49:49,347 Test predictions: 48/83
+2026-12-07 18:49:49,368 Test predictions: 52/83
+2026-12-07 18:49:49,389 Test predictions: 56/83
+2026-12-07 18:49:49,409 Test predictions: 60/83
+2026-12-07 18:49:49,426 Test predictions: 64/83
+2026-12-07 18:49:49,442 Test predictions: 68/83
+2026-12-07 18:49:49,459 Test predictions: 72/83
+2026-12-07 18:49:49,476 Test predictions: 76/83
+2026-12-07 18:49:49,493 Test predictions: 80/83
+2026-12-07 18:49:49,507 Test predictions: 83/83
+2026-12-07 18:50:20,271 Results: {'image_auroc': 1.0, 'pixel_auroc': 0.9829383445925959, 'aupro_30': 0.950550377368927, 'fit_seconds': 13.113819279999007, 'inference_seconds': 0.9092046410005423, 'seconds_per_image': 0.010954272783139063, 'images_per_second': 91.28857933309922, 'metric_seconds': 29.11992704000113, 'fit_peak_gpu_allocated_mib': 613.0341796875, 'inference_peak_gpu_allocated_mib': 359.06005859375}

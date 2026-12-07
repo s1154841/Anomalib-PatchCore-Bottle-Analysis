@@ -1,0 +1,67 @@
+{
+  "configurations": {
+    "E00": {
+      "backbone": "wide_resnet50_2",
+      "layers": [
+        "layer2",
+        "layer3"
+      ],
+      "coreset_ratio": 0.1,
+      "train_batch_size": 32,
+      "eval_batch_size": 32
+    },
+    "E16": {
+      "backbone": "wide_resnet50_2",
+      "layers": [
+        "layer2"
+      ],
+      "coreset_ratio": 0.1,
+      "train_batch_size": 32,
+      "eval_batch_size": 4
+    },
+    "E17": {
+      "backbone": "wide_resnet50_2",
+      "layers": [
+        "layer2"
+      ],
+      "coreset_ratio": 0.05,
+      "train_batch_size": 32,
+      "eval_batch_size": 4
+    },
+    "E18": {
+      "backbone": "resnet18",
+      "layers": [
+        "layer2"
+      ],
+      "coreset_ratio": 0.05,
+      "train_batch_size": 32,
+      "eval_batch_size": 4
+    }
+  },
+  "fixed": {
+    "image_size": [
+      256,
+      256
+    ],
+    "num_neighbors": 9,
+    "pre_trained": true,
+    "train_count": 209,
+    "test_count": 83,
+    "anomalib": "2.2.0",
+    "weight_provenance": "Experiment_04_Backbone/weights.json (same cached timm weights)",
+    "shuffle": false,
+    "num_workers": 4,
+    "no_external_warmup": true
+  },
+  "formal_repeats_per_seed": {
+    "0": 3,
+    "1": 1,
+    "2": 1
+  },
+  "seed_accuracy": "First completed trial by trial number for each seed. Sample SD over seeds 0/1/2.",
+  "paired_comparison": "Same seed; accuracy uses the representative trial; resource time averages within seed.",
+  "pareto": "Maximize 3-seed mean AUPRO, minimize seed-0 mean inference time and peak GPU allocation, and minimize theoretical bank size. Dominance requires no worse on all and better on at least one.",
+  "per_defect": "Same 20 normal images plus all images and masks for one defect category. One trial per seed.",
+  "heatmap": "Seed 0 trial 1, first sorted image per category; one common raw scale.",
+  "limitation": "Exploratory comparisons reuse the same Bottle test set. Seeds do not provide independent test data."
+}

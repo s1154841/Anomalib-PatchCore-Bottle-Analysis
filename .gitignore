@@ -1,0 +1,14 @@
+.venvs/
+__pycache__/
+*.py[cod]
+.env
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.zip
+/datasets/bottle/train/
+/datasets/bottle/test/
+/datasets/bottle/ground_truth/
+/results/Anomalib/*
+!/results/Anomalib/.gitkeep

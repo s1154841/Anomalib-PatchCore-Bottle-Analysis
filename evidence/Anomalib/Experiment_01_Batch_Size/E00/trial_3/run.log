@@ -1,0 +1,17 @@
+2026-12-07 16:28:35,276 GPU=NVIDIA GeForce RTX 5070 Ti torch=2.11.0+cu128 CUDA=12.8 Anomalib=2.2.0
+2026-12-07 16:28:35,287 Initializing Patchcore model.
+2026-12-07 16:28:35,838 Loading pretrained weights from Hugging Face hub (timm/wide_resnet50_2.racm_in1k)
+2026-12-07 16:28:35,843 [timm/wide_resnet50_2.racm_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2026-12-07 16:28:35,862 Missing keys (fc.weight, fc.bias) discovered while loading pretrained weights. This is expected if model is being adapted.
+2026-12-07 16:28:37,316 Normal images embedded: 32/209
+2026-12-07 16:28:37,373 Normal images embedded: 64/209
+2026-12-07 16:28:37,451 Normal images embedded: 96/209
+2026-12-07 16:28:37,528 Normal images embedded: 128/209
+2026-12-07 16:28:37,603 Normal images embedded: 160/209
+2026-12-07 16:28:37,675 Normal images embedded: 192/209
+2026-12-07 16:28:37,747 Normal images embedded: 209/209
+2026-12-07 16:28:37,760 Applying core-set subsampling to get the embedding.
+2026-12-07 16:29:03,273 Test predictions: 32/83
+2026-12-07 16:29:03,535 Test predictions: 64/83
+2026-12-07 16:29:03,699 Test predictions: 83/83
+2026-12-07 16:29:33,881 Results: {'image_auroc': 1.0, 'pixel_auroc': 0.9840633024502229, 'aupro_30': 0.9397236704826355, 'fit_seconds': 24.79338958300002, 'inference_seconds': 1.738291467999943, 'seconds_per_image': 0.020943270698794494, 'images_per_second': 47.74803393328438, 'metric_seconds': 29.507502455000008, 'fit_peak_gpu_allocated_mib': 2605.02099609375, 'inference_peak_gpu_allocated_mib': 5902.75}

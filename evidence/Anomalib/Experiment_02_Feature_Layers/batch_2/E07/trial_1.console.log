@@ -1,0 +1,157 @@
+Seed set to 0
+2026-12-07 17:04:50,772 GPU=NVIDIA GeForce RTX 5070 Ti torch=2.11.0+cu128 CUDA=12.8 Anomalib=2.2.0
+2026-12-07 17:04:50,783 Initializing Patchcore model.
+/home/user/AI_Projects/Industrial_Anomaly_Detection/.venvs/anomalib-patchcore/lib/python3.12/site-packages/lightning/pytorch/utilities/parsing.py:213: Attribute 'pre_processor' is an instance of `nn.Module` and is already saved during checkpointing. It is recommended to ignore them using `self.save_hyperparameters(ignore=['pre_processor'])`.
+2026-12-07 17:04:51,318 Loading pretrained weights from Hugging Face hub (timm/wide_resnet50_2.racm_in1k)
+2026-12-07 17:04:51,324 [timm/wide_resnet50_2.racm_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2026-12-07 17:04:51,342 Missing keys (fc.weight, fc.bias) discovered while loading pretrained weights. This is expected if model is being adapted.
+2026-12-07 17:04:51,911 Normal images embedded: 2/209
+2026-12-07 17:04:51,916 Normal images embedded: 4/209
+2026-12-07 17:04:51,923 Normal images embedded: 6/209
+2026-12-07 17:04:51,930 Normal images embedded: 8/209
+2026-12-07 17:04:51,936 Normal images embedded: 10/209
+2026-12-07 17:04:51,944 Normal images embedded: 12/209
+2026-12-07 17:04:51,951 Normal images embedded: 14/209
+2026-12-07 17:04:51,960 Normal images embedded: 16/209
+2026-12-07 17:04:51,967 Normal images embedded: 18/209
+2026-12-07 17:04:51,974 Normal images embedded: 20/209
+2026-12-07 17:04:51,981 Normal images embedded: 22/209
+2026-12-07 17:04:51,988 Normal images embedded: 24/209
+2026-12-07 17:04:51,995 Normal images embedded: 26/209
+2026-12-07 17:04:52,016 Normal images embedded: 28/209
+2026-12-07 17:04:52,025 Normal images embedded: 30/209
+2026-12-07 17:04:52,034 Normal images embedded: 32/209
+2026-12-07 17:04:52,040 Normal images embedded: 34/209
+2026-12-07 17:04:52,066 Normal images embedded: 36/209
+2026-12-07 17:04:52,072 Normal images embedded: 38/209
+2026-12-07 17:04:52,082 Normal images embedded: 40/209
+2026-12-07 17:04:52,090 Normal images embedded: 42/209
+2026-12-07 17:04:52,111 Normal images embedded: 44/209
+2026-12-07 17:04:52,117 Normal images embedded: 46/209
+2026-12-07 17:04:52,127 Normal images embedded: 48/209
+2026-12-07 17:04:52,135 Normal images embedded: 50/209
+2026-12-07 17:04:52,156 Normal images embedded: 52/209
+2026-12-07 17:04:52,163 Normal images embedded: 54/209
+2026-12-07 17:04:52,176 Normal images embedded: 56/209
+2026-12-07 17:04:52,186 Normal images embedded: 58/209
+2026-12-07 17:04:52,202 Normal images embedded: 60/209
+2026-12-07 17:04:52,209 Normal images embedded: 62/209
+2026-12-07 17:04:52,222 Normal images embedded: 64/209
+2026-12-07 17:04:52,230 Normal images embedded: 66/209
+2026-12-07 17:04:52,245 Normal images embedded: 68/209
+2026-12-07 17:04:52,256 Normal images embedded: 70/209
+2026-12-07 17:04:52,271 Normal images embedded: 72/209
+2026-12-07 17:04:52,277 Normal images embedded: 74/209
+2026-12-07 17:04:52,292 Normal images embedded: 76/209
+2026-12-07 17:04:52,298 Normal images embedded: 78/209
+2026-12-07 17:04:52,319 Normal images embedded: 80/209
+2026-12-07 17:04:52,324 Normal images embedded: 82/209
+2026-12-07 17:04:52,339 Normal images embedded: 84/209
+2026-12-07 17:04:52,349 Normal images embedded: 86/209
+2026-12-07 17:04:52,366 Normal images embedded: 88/209
+2026-12-07 17:04:52,373 Normal images embedded: 90/209
+2026-12-07 17:04:52,385 Normal images embedded: 92/209
+2026-12-07 17:04:52,392 Normal images embedded: 94/209
+2026-12-07 17:04:52,412 Normal images embedded: 96/209
+2026-12-07 17:04:52,421 Normal images embedded: 98/209
+2026-12-07 17:04:52,431 Normal images embedded: 100/209
+2026-12-07 17:04:52,440 Normal images embedded: 102/209
+2026-12-07 17:04:52,458 Normal images embedded: 104/209
+2026-12-07 17:04:52,466 Normal images embedded: 106/209
+2026-12-07 17:04:52,480 Normal images embedded: 108/209
+2026-12-07 17:04:52,491 Normal images embedded: 110/209
+2026-12-07 17:04:52,505 Normal images embedded: 112/209
+2026-12-07 17:04:52,511 Normal images embedded: 114/209
+2026-12-07 17:04:52,525 Normal images embedded: 116/209
+2026-12-07 17:04:52,533 Normal images embedded: 118/209
+2026-12-07 17:04:52,550 Normal images embedded: 120/209
+2026-12-07 17:04:52,557 Normal images embedded: 122/209
+2026-12-07 17:04:52,575 Normal images embedded: 124/209
+2026-12-07 17:04:52,583 Normal images embedded: 126/209
+2026-12-07 17:04:52,597 Normal images embedded: 128/209
+2026-12-07 17:04:52,604 Normal images embedded: 130/209
+2026-12-07 17:04:52,621 Normal images embedded: 132/209
+2026-12-07 17:04:52,630 Normal images embedded: 134/209
+2026-12-07 17:04:52,648 Normal images embedded: 136/209
+2026-12-07 17:04:52,654 Normal images embedded: 138/209
+2026-12-07 17:04:52,664 Normal images embedded: 140/209
+2026-12-07 17:04:52,672 Normal images embedded: 142/209
+2026-12-07 17:04:52,696 Normal images embedded: 144/209
+2026-12-07 17:04:52,703 Normal images embedded: 146/209
+2026-12-07 17:04:52,714 Normal images embedded: 148/209
+2026-12-07 17:04:52,720 Normal images embedded: 150/209
+2026-12-07 17:04:52,739 Normal images embedded: 152/209
+2026-12-07 17:04:52,747 Normal images embedded: 154/209
+2026-12-07 17:04:52,758 Normal images embedded: 156/209
+2026-12-07 17:04:52,766 Normal images embedded: 158/209
+2026-12-07 17:04:52,786 Normal images embedded: 160/209
+2026-12-07 17:04:52,794 Normal images embedded: 162/209
+2026-12-07 17:04:52,804 Normal images embedded: 164/209
+2026-12-07 17:04:52,812 Normal images embedded: 166/209
+2026-12-07 17:04:52,834 Normal images embedded: 168/209
+2026-12-07 17:04:52,841 Normal images embedded: 170/209
+2026-12-07 17:04:52,850 Normal images embedded: 172/209
+2026-12-07 17:04:52,858 Normal images embedded: 174/209
+2026-12-07 17:04:52,881 Normal images embedded: 176/209
+2026-12-07 17:04:52,888 Normal images embedded: 178/209
+2026-12-07 17:04:52,899 Normal images embedded: 180/209
+2026-12-07 17:04:52,907 Normal images embedded: 182/209
+2026-12-07 17:04:52,932 Normal images embedded: 184/209
+2026-12-07 17:04:52,940 Normal images embedded: 186/209
+2026-12-07 17:04:52,946 Normal images embedded: 188/209
+2026-12-07 17:04:52,953 Normal images embedded: 190/209
+2026-12-07 17:04:52,976 Normal images embedded: 192/209
+2026-12-07 17:04:52,983 Normal images embedded: 194/209
+2026-12-07 17:04:52,992 Normal images embedded: 196/209
+2026-12-07 17:04:52,998 Normal images embedded: 198/209
+2026-12-07 17:04:53,023 Normal images embedded: 200/209
+2026-12-07 17:04:53,029 Normal images embedded: 202/209
+2026-12-07 17:04:53,039 Normal images embedded: 204/209
+2026-12-07 17:04:53,046 Normal images embedded: 206/209
+2026-12-07 17:04:53,065 Normal images embedded: 208/209
+2026-12-07 17:04:53,098 Normal images embedded: 209/209
+2026-12-07 17:04:53,112 Applying core-set subsampling to get the embedding.
+Selecting Coreset Indices.:   0%|          | 0/21401 [00:00<?, ?it/s]Selecting Coreset Indices.:   0%|          | 1/21401 [00:00<45:06,  7.91it/s]Selecting Coreset Indices.:   0%|          | 78/21401 [00:00<00:51, 410.50it/s]Selecting Coreset Indices.:   1%|          | 169/21401 [00:00<00:34, 623.40it/s]Selecting Coreset Indices.:   1%|          | 261/21401 [00:00<00:28, 735.96it/s]Selecting Coreset Indices.:   2%|▏         | 353/21401 [00:00<00:26, 799.42it/s]Selecting Coreset Indices.:   2%|▏         | 445/21401 [00:00<00:25, 837.91it/s]Selecting Coreset Indices.:   2%|▏         | 532/21401 [00:00<00:24, 848.25it/s]Selecting Coreset Indices.:   3%|▎         | 625/21401 [00:00<00:23, 871.44it/s]Selecting Coreset Indices.:   3%|▎         | 717/21401 [00:00<00:23, 884.46it/s]Selecting Coreset Indices.:   4%|▍         | 809/21401 [00:01<00:23, 895.30it/s]Selecting Coreset Indices.:   4%|▍         | 901/21401 [00:01<00:22, 899.83it/s]Selecting Coreset Indices.:   5%|▍         | 993/21401 [00:01<00:22, 905.83it/s]Selecting Coreset Indices.:   5%|▌         | 1085/21401 [00:01<00:22, 909.50it/s]Selecting Coreset Indices.:   6%|▌         | 1178/21401 [00:01<00:22, 912.96it/s]Selecting Coreset Indices.:   6%|▌         | 1270/21401 [00:01<00:22, 913.79it/s]Selecting Coreset Indices.:   6%|▋         | 1363/21401 [00:01<00:21, 918.20it/s]Selecting Coreset Indices.:   7%|▋         | 1455/21401 [00:01<00:21, 917.56it/s]Selecting Coreset Indices.:   7%|▋         | 1548/21401 [00:01<00:21, 920.35it/s]Selecting Coreset Indices.:   8%|▊         | 1641/21401 [00:01<00:21, 920.65it/s]Selecting Coreset Indices.:   8%|▊         | 1734/21401 [00:02<00:21, 918.91it/s]Selecting Coreset Indices.:   9%|▊         | 1826/21401 [00:02<00:21, 918.09it/s]Selecting Coreset Indices.:   9%|▉         | 1919/21401 [00:02<00:21, 921.12it/s]Selecting Coreset Indices.:   9%|▉         | 2012/21401 [00:02<00:21, 919.38it/s]Selecting Coreset Indices.:  10%|▉         | 2104/21401 [00:02<00:21, 918.53it/s]Selecting Coreset Indices.:  10%|█         | 2197/21401 [00:02<00:20, 920.14it/s]Selecting Coreset Indices.:  11%|█         | 2290/21401 [00:02<00:20, 915.95it/s]Selecting Coreset Indices.:  11%|█         | 2382/21401 [00:02<00:20, 909.88it/s]Selecting Coreset Indices.:  12%|█▏        | 2474/21401 [00:02<00:20, 911.97it/s]Selecting Coreset Indices.:  12%|█▏        | 2566/21401 [00:02<00:20, 913.43it/s]Selecting Coreset Indices.:  12%|█▏        | 2658/21401 [00:03<00:20, 909.29it/s]Selecting Coreset Indices.:  13%|█▎        | 2749/21401 [00:03<00:20, 907.10it/s]Selecting Coreset Indices.:  13%|█▎        | 2840/21401 [00:03<00:20, 901.96it/s]Selecting Coreset Indices.:  14%|█▎        | 2931/21401 [00:03<00:20, 901.85it/s]Selecting Coreset Indices.:  14%|█▍        | 3023/21401 [00:03<00:20, 905.63it/s]Selecting Coreset Indices.:  15%|█▍        | 3115/21401 [00:03<00:20, 908.84it/s]Selecting Coreset Indices.:  15%|█▍        | 3207/21401 [00:03<00:19, 911.11it/s]Selecting Coreset Indices.:  15%|█▌        | 3299/21401 [00:03<00:19, 912.55it/s]Selecting Coreset Indices.:  16%|█▌        | 3391/21401 [00:03<00:19, 912.82it/s]Selecting Coreset Indices.:  16%|█▋        | 3484/21401 [00:03<00:19, 916.38it/s]Selecting Coreset Indices.:  17%|█▋        | 3577/21401 [00:04<00:19, 919.30it/s]Selecting Coreset Indices.:  17%|█▋        | 3669/21401 [00:04<00:19, 918.10it/s]Selecting Coreset Indices.:  18%|█▊        | 3761/21401 [00:04<00:19, 917.39it/s]Selecting Coreset Indices.:  18%|█▊        | 3853/21401 [00:04<00:19, 914.05it/s]Selecting Coreset Indices.:  18%|█▊        | 3945/21401 [00:04<00:19, 909.89it/s]Selecting Coreset Indices.:  19%|█▉        | 4037/21401 [00:04<00:19, 910.17it/s]Selecting Coreset Indices.:  19%|█▉        | 4129/21401 [00:04<00:18, 910.84it/s]Selecting Coreset Indices.:  20%|█▉        | 4221/21401 [00:04<00:19, 901.83it/s]Selecting Coreset Indices.:  20%|██        | 4313/21401 [00:04<00:18, 905.74it/s]Selecting Coreset Indices.:  21%|██        | 4405/21401 [00:04<00:18, 908.09it/s]Selecting Coreset Indices.:  21%|██        | 4497/21401 [00:05<00:18, 911.31it/s]Selecting Coreset Indices.:  21%|██▏       | 4589/21401 [00:06<01:12, 231.32it/s]Selecting Coreset Indices.:  22%|██▏       | 4681/21401 [00:06<00:56, 298.24it/s]Selecting Coreset Indices.:  22%|██▏       | 4772/21401 [00:06<00:44, 372.82it/s]Selecting Coreset Indices.:  23%|██▎       | 4860/21401 [00:06<00:36, 447.61it/s]Selecting Coreset Indices.:  23%|██▎       | 4947/21401 [00:06<00:31, 521.08it/s]Selecting Coreset Indices.:  24%|██▎       | 5035/21401 [00:06<00:27, 592.13it/s]Selecting Coreset Indices.:  24%|██▍       | 5123/21401 [00:06<00:24, 655.54it/s]Selecting Coreset Indices.:  24%|██▍       | 5210/21401 [00:06<00:22, 707.07it/s]Selecting Coreset Indices.:  25%|██▍       | 5298/21401 [00:06<00:21, 751.10it/s]Selecting Coreset Indices.:  25%|██▌       | 5386/21401 [00:07<00:20, 784.04it/s]Selecting Coreset Indices.:  26%|██▌       | 5473/21401 [00:07<00:19, 806.66it/s]Selecting Coreset Indices.:  26%|██▌       | 5560/21401 [00:07<00:19, 824.37it/s]Selecting Coreset Indices.:  26%|██▋       | 5647/21401 [00:07<00:18, 835.32it/s]Selecting Coreset Indices.:  27%|██▋       | 5737/21401 [00:07<00:18, 853.33it/s]Selecting Coreset Indices.:  27%|██▋       | 5829/21401 [00:07<00:17, 870.93it/s]Selecting Coreset Indices.:  28%|██▊       | 5921/21401 [00:07<00:17, 882.31it/s]Selecting Coreset Indices.:  28%|██▊       | 6011/21401 [00:07<00:17, 879.61it/s]Selecting Coreset Indices.:  29%|██▊       | 6102/21401 [00:07<00:17, 887.31it/s]Selecting Coreset Indices.:  29%|██▉       | 6194/21401 [00:07<00:16, 896.52it/s]Selecting Coreset Indices.:  29%|██▉       | 6285/21401 [00:08<00:16, 899.73it/s]Selecting Coreset Indices.:  30%|██▉       | 6378/21401 [00:08<00:16, 906.95it/s]Selecting Coreset Indices.:  30%|███       | 6470/21401 [00:08<00:16, 909.29it/s]Selecting Coreset Indices.:  31%|███       | 6562/21401 [00:08<00:16, 910.89it/s]Selecting Coreset Indices.:  31%|███       | 6654/21401 [00:08<00:16, 910.15it/s]Selecting Coreset Indices.:  32%|███▏      | 6746/21401 [00:08<00:16, 912.31it/s]Selecting Coreset Indices.:  32%|███▏      | 6838/21401 [00:08<00:16, 909.04it/s]Selecting Coreset Indices.:  32%|███▏      | 6931/21401 [00:08<00:15, 912.45it/s]Selecting Coreset Indices.:  33%|███▎      | 7023/21401 [00:08<00:15, 912.69it/s]Selecting Coreset Indices.:  33%|███▎      | 7115/21401 [00:08<00:15, 910.95it/s]Selecting Coreset Indices.:  34%|███▎      | 7207/21401 [00:09<00:15, 909.43it/s]Selecting Coreset Indices.:  34%|███▍      | 7298/21401 [00:09<00:15, 908.93it/s]Selecting Coreset Indices.:  35%|███▍      | 7389/21401 [00:09<00:15, 908.60it/s]Selecting Coreset Indices.:  35%|███▍      | 7481/21401 [00:09<00:15, 911.31it/s]Selecting Coreset Indices.:  35%|███▌      | 7573/21401 [00:09<00:15, 910.98it/s]Selecting Coreset Indices.:  36%|███▌      | 7665/21401 [00:09<00:15, 912.47it/s]Selecting Coreset Indices.:  36%|███▌      | 7757/21401 [00:09<00:14, 911.92it/s]Selecting Coreset Indices.:  37%|███▋      | 7849/21401 [00:09<00:14, 906.46it/s]Selecting Coreset Indices.:  37%|███▋      | 7941/21401 [00:09<00:14, 909.43it/s]Selecting Coreset Indices.:  38%|███▊      | 8033/21401 [00:09<00:14, 912.20it/s]Selecting Coreset Indices.:  38%|███▊      | 8126/21401 [00:10<00:14, 916.00it/s]Selecting Coreset Indices.:  38%|███▊      | 8219/21401 [00:10<00:14, 917.77it/s]Selecting Coreset Indices.:  39%|███▉      | 8311/21401 [00:10<00:14, 917.78it/s]Selecting Coreset Indices.:  39%|███▉      | 8404/21401 [00:10<00:14, 920.60it/s]Selecting Coreset Indices.:  40%|███▉      | 8497/21401 [00:10<00:14, 921.05it/s]Selecting Coreset Indices.:  40%|████      | 8590/21401 [00:10<00:13, 918.02it/s]Selecting Coreset Indices.:  41%|████      | 8683/21401 [00:10<00:13, 919.39it/s]Selecting Coreset Indices.:  41%|████      | 8775/21401 [00:10<00:13, 915.91it/s]Selecting Coreset Indices.:  41%|████▏     | 8867/21401 [00:10<00:13, 911.22it/s]Selecting Coreset Indices.:  42%|████▏     | 8959/21401 [00:10<00:13, 912.70it/s]Selecting Coreset Indices.:  42%|████▏     | 9051/21401 [00:11<00:13, 910.47it/s]Selecting Coreset Indices.:  43%|████▎     | 9143/21401 [00:11<00:13, 909.24it/s]Selecting Coreset Indices.:  43%|████▎     | 9235/21401 [00:11<00:13, 910.07it/s]Selecting Coreset Indices.:  44%|████▎     | 9327/21401 [00:11<00:13, 912.90it/s]Selecting Coreset Indices.:  44%|████▍     | 9419/21401 [00:11<00:13, 910.37it/s]Selecting Coreset Indices.:  44%|████▍     | 9511/21401 [00:11<00:13, 911.88it/s]Selecting Coreset Indices.:  45%|████▍     | 9603/21401 [00:11<00:12, 910.70it/s]Selecting Coreset Indices.:  45%|████▌     | 9695/21401 [00:11<00:12, 904.80it/s]Selecting Coreset Indices.:  46%|████▌     | 9787/21401 [00:11<00:12, 908.19it/s]Selecting Coreset Indices.:  46%|████▌     | 9878/21401 [00:12<00:12, 908.03it/s]Selecting Coreset Indices.:  47%|████▋     | 9970/21401 [00:12<00:12, 908.79it/s]Selecting Coreset Indices.:  47%|████▋     | 10062/21401 [00:12<00:12, 911.50it/s]Selecting Coreset Indices.:  47%|████▋     | 10154/21401 [00:12<00:12, 909.98it/s]Selecting Coreset Indices.:  48%|████▊     | 10247/21401 [00:12<00:12, 914.12it/s]Selecting Coreset Indices.:  48%|████▊     | 10339/21401 [00:12<00:12, 914.81it/s]Selecting Coreset Indices.:  49%|████▊     | 10431/21401 [00:12<00:11, 914.81it/s]Selecting Coreset Indices.:  49%|████▉     | 10523/21401 [00:12<00:11, 912.44it/s]Selecting Coreset Indices.:  50%|████▉     | 10616/21401 [00:12<00:11, 916.60it/s]Selecting Coreset Indices.:  50%|█████     | 10708/21401 [00:12<00:11, 902.36it/s]Selecting Coreset Indices.:  50%|█████     | 10799/21401 [00:13<00:11, 891.42it/s]Selecting Coreset Indices.:  51%|█████     | 10891/21401 [00:13<00:11, 896.88it/s]Selecting Coreset Indices.:  51%|█████▏    | 10982/21401 [00:13<00:11, 900.19it/s]Selecting Coreset Indices.:  52%|█████▏    | 11074/21401 [00:13<00:11, 905.72it/s]Selecting Coreset Indices.:  52%|█████▏    | 11167/21401 [00:13<00:11, 910.59it/s]Selecting Coreset Indices.:  53%|█████▎    | 11259/21401 [00:13<00:11, 913.22it/s]Selecting Coreset Indices.:  53%|█████▎    | 11351/21401 [00:13<00:10, 914.37it/s]Selecting Coreset Indices.:  53%|█████▎    | 11443/21401 [00:13<00:10, 914.26it/s]Selecting Coreset Indices.:  54%|█████▍    | 11535/21401 [00:13<00:10, 907.83it/s]Selecting Coreset Indices.:  54%|█████▍    | 11627/21401 [00:13<00:10, 909.62it/s]Selecting Coreset Indices.:  55%|█████▍    | 11718/21401 [00:14<00:10, 908.78it/s]Selecting Coreset Indices.:  55%|█████▌    | 11812/21401 [00:14<00:10, 917.46it/s]Selecting Coreset Indices.:  56%|█████▌    | 11905/21401 [00:14<00:10, 921.19it/s]Selecting Coreset Indices.:  56%|█████▌    | 11998/21401 [00:14<00:10, 921.87it/s]Selecting Coreset Indices.:  56%|█████▋    | 12091/21401 [00:14<00:10, 915.57it/s]Selecting Coreset Indices.:  57%|█████▋    | 12184/21401 [00:14<00:10, 918.81it/s]Selecting Coreset Indices.:  57%|█████▋    | 12276/21401 [00:14<00:09, 917.76it/s]Selecting Coreset Indices.:  58%|█████▊    | 12368/21401 [00:14<00:09, 915.12it/s]Selecting Coreset Indices.:  58%|█████▊    | 12460/21401 [00:14<00:09, 916.01it/s]Selecting Coreset Indices.:  59%|█████▊    | 12553/21401 [00:14<00:09, 918.04it/s]Selecting Coreset Indices.:  59%|█████▉    | 12645/21401 [00:15<00:09, 917.86it/s]Selecting Coreset Indices.:  60%|█████▉    | 12738/21401 [00:15<00:09, 919.05it/s]Selecting Coreset Indices.:  60%|█████▉    | 12831/21401 [00:15<00:09, 921.16it/s]Selecting Coreset Indices.:  60%|██████    | 12924/21401 [00:15<00:09, 914.40it/s]Selecting Coreset Indices.:  61%|██████    | 13016/21401 [00:15<00:09, 915.37it/s]Selecting Coreset Indices.:  61%|██████    | 13108/21401 [00:15<00:09, 916.05it/s]Selecting Coreset Indices.:  62%|██████▏   | 13201/21401 [00:15<00:08, 918.41it/s]Selecting Coreset Indices.:  62%|██████▏   | 13293/21401 [00:15<00:08, 918.72it/s]Selecting Coreset Indices.:  63%|██████▎   | 13385/21401 [00:15<00:08, 917.85it/s]Selecting Coreset Indices.:  63%|██████▎   | 13477/21401 [00:15<00:08, 918.46it/s]Selecting Coreset Indices.:  63%|██████▎   | 13569/21401 [00:16<00:08, 916.28it/s]Selecting Coreset Indices.:  64%|██████▍   | 13661/21401 [00:16<00:08, 916.79it/s]Selecting Coreset Indices.:  64%|██████▍   | 13754/21401 [00:16<00:08, 918.55it/s]Selecting Coreset Indices.:  65%|██████▍   | 13847/21401 [00:16<00:08, 921.78it/s]Selecting Coreset Indices.:  65%|██████▌   | 13940/21401 [00:16<00:08, 919.93it/s]Selecting Coreset Indices.:  66%|██████▌   | 14033/21401 [00:16<00:08, 920.45it/s]Selecting Coreset Indices.:  66%|██████▌   | 14126/21401 [00:16<00:07, 916.18it/s]Selecting Coreset Indices.:  66%|██████▋   | 14218/21401 [00:16<00:07, 913.41it/s]Selecting Coreset Indices.:  67%|██████▋   | 14310/21401 [00:16<00:07, 911.05it/s]Selecting Coreset Indices.:  67%|██████▋   | 14402/21401 [00:16<00:07, 911.71it/s]Selecting Coreset Indices.:  68%|██████▊   | 14495/21401 [00:17<00:07, 914.76it/s]Selecting Coreset Indices.:  68%|██████▊   | 14587/21401 [00:17<00:07, 911.98it/s]Selecting Coreset Indices.:  69%|██████▊   | 14679/21401 [00:17<00:07, 912.15it/s]Selecting Coreset Indices.:  69%|██████▉   | 14771/21401 [00:17<00:07, 909.63it/s]Selecting Coreset Indices.:  69%|██████▉   | 14863/21401 [00:17<00:07, 910.20it/s]Selecting Coreset Indices.:  70%|██████▉   | 14955/21401 [00:17<00:07, 911.26it/s]Selecting Coreset Indices.:  70%|███████   | 15048/21401 [00:17<00:06, 916.14it/s]Selecting Coreset Indices.:  71%|███████   | 15141/21401 [00:17<00:06, 918.41it/s]Selecting Coreset Indices.:  71%|███████   | 15233/21401 [00:17<00:06, 916.34it/s]Selecting Coreset Indices.:  72%|███████▏  | 15325/21401 [00:17<00:06, 913.32it/s]Selecting Coreset Indices.:  72%|███████▏  | 15417/21401 [00:18<00:06, 914.65it/s]Selecting Coreset Indices.:  72%|███████▏  | 15510/21401 [00:18<00:06, 917.70it/s]Selecting Coreset Indices.:  73%|███████▎  | 15602/21401 [00:18<00:06, 916.35it/s]Selecting Coreset Indices.:  73%|███████▎  | 15694/21401 [00:18<00:06, 914.22it/s]Selecting Coreset Indices.:  74%|███████▍  | 15786/21401 [00:18<00:06, 915.36it/s]Selecting Coreset Indices.:  74%|███████▍  | 15878/21401 [00:18<00:06, 914.56it/s]Selecting Coreset Indices.:  75%|███████▍  | 15971/21401 [00:18<00:05, 917.61it/s]Selecting Coreset Indices.:  75%|███████▌  | 16064/21401 [00:18<00:05, 918.27it/s]Selecting Coreset Indices.:  75%|███████▌  | 16156/21401 [00:18<00:05, 917.00it/s]Selecting Coreset Indices.:  76%|███████▌  | 16249/21401 [00:18<00:05, 917.96it/s]Selecting Coreset Indices.:  76%|███████▋  | 16341/21401 [00:19<00:05, 913.93it/s]Selecting Coreset Indices.:  77%|███████▋  | 16434/21401 [00:19<00:05, 916.12it/s]Selecting Coreset Indices.:  77%|███████▋  | 16527/21401 [00:19<00:05, 917.88it/s]Selecting Coreset Indices.:  78%|███████▊  | 16620/21401 [00:19<00:05, 920.94it/s]Selecting Coreset Indices.:  78%|███████▊  | 16713/21401 [00:19<00:05, 919.43it/s]Selecting Coreset Indices.:  79%|███████▊  | 16805/21401 [00:19<00:05, 918.12it/s]Selecting Coreset Indices.:  79%|███████▉  | 16897/21401 [00:19<00:04, 917.68it/s]Selecting Coreset Indices.:  79%|███████▉  | 16989/21401 [00:19<00:04, 914.63it/s]Selecting Coreset Indices.:  80%|███████▉  | 17081/21401 [00:19<00:04, 912.55it/s]Selecting Coreset Indices.:  80%|████████  | 17174/21401 [00:19<00:04, 915.70it/s]Selecting Coreset Indices.:  81%|████████  | 17266/21401 [00:20<00:04, 914.21it/s]Selecting Coreset Indices.:  81%|████████  | 17359/21401 [00:20<00:04, 916.00it/s]Selecting Coreset Indices.:  82%|████████▏ | 17452/21401 [00:20<00:04, 917.74it/s]Selecting Coreset Indices.:  82%|████████▏ | 17544/21401 [00:20<00:04, 916.44it/s]Selecting Coreset Indices.:  82%|████████▏ | 17637/21401 [00:20<00:04, 920.27it/s]Selecting Coreset Indices.:  83%|████████▎ | 17730/21401 [00:20<00:03, 921.14it/s]Selecting Coreset Indices.:  83%|████████▎ | 17823/21401 [00:20<00:03, 920.47it/s]Selecting Coreset Indices.:  84%|████████▎ | 17916/21401 [00:20<00:03, 921.31it/s]Selecting Coreset Indices.:  84%|████████▍ | 18009/21401 [00:20<00:03, 920.16it/s]Selecting Coreset Indices.:  85%|████████▍ | 18102/21401 [00:20<00:03, 919.79it/s]Selecting Coreset Indices.:  85%|████████▌ | 18195/21401 [00:21<00:03, 920.39it/s]Selecting Coreset Indices.:  85%|████████▌ | 18288/21401 [00:21<00:03, 920.12it/s]Selecting Coreset Indices.:  86%|████████▌ | 18381/21401 [00:21<00:03, 918.93it/s]Selecting Coreset Indices.:  86%|████████▋ | 18474/21401 [00:21<00:03, 919.36it/s]Selecting Coreset Indices.:  87%|████████▋ | 18566/21401 [00:21<00:03, 914.51it/s]Selecting Coreset Indices.:  87%|████████▋ | 18658/21401 [00:21<00:02, 915.18it/s]Selecting Coreset Indices.:  88%|████████▊ | 18750/21401 [00:21<00:02, 915.53it/s]Selecting Coreset Indices.:  88%|████████▊ | 18842/21401 [00:21<00:02, 914.48it/s]Selecting Coreset Indices.:  88%|████████▊ | 18934/21401 [00:21<00:02, 915.89it/s]Selecting Coreset Indices.:  89%|████████▉ | 19026/21401 [00:22<00:02, 912.57it/s]Selecting Coreset Indices.:  89%|████████▉ | 19119/21401 [00:22<00:02, 915.01it/s]Selecting Coreset Indices.:  90%|████████▉ | 19211/21401 [00:22<00:02, 915.81it/s]Selecting Coreset Indices.:  90%|█████████ | 19304/21401 [00:22<00:02, 917.84it/s]Selecting Coreset Indices.:  91%|█████████ | 19396/21401 [00:22<00:02, 916.83it/s]Selecting Coreset Indices.:  91%|█████████ | 19488/21401 [00:22<00:02, 915.33it/s]Selecting Coreset Indices.:  91%|█████████▏| 19581/21401 [00:22<00:01, 917.01it/s]Selecting Coreset Indices.:  92%|█████████▏| 19673/21401 [00:22<00:01, 915.83it/s]Selecting Coreset Indices.:  92%|█████████▏| 19766/21401 [00:22<00:01, 917.91it/s]Selecting Coreset Indices.:  93%|█████████▎| 19859/21401 [00:22<00:01, 919.01it/s]Selecting Coreset Indices.:  93%|█████████▎| 19951/21401 [00:23<00:01, 918.29it/s]Selecting Coreset Indices.:  94%|█████████▎| 20044/21401 [00:23<00:01, 921.53it/s]Selecting Coreset Indices.:  94%|█████████▍| 20137/21401 [00:23<00:01, 923.67it/s]Selecting Coreset Indices.:  95%|█████████▍| 20230/21401 [00:23<00:01, 920.99it/s]Selecting Coreset Indices.:  95%|█████████▍| 20323/21401 [00:23<00:01, 917.51it/s]Selecting Coreset Indices.:  95%|█████████▌| 20415/21401 [00:23<00:01, 917.08it/s]Selecting Coreset Indices.:  96%|█████████▌| 20507/21401 [00:23<00:00, 916.94it/s]Selecting Coreset Indices.:  96%|█████████▋| 20601/21401 [00:23<00:00, 921.19it/s]Selecting Coreset Indices.:  97%|█████████▋| 20694/21401 [00:23<00:00, 922.22it/s]Selecting Coreset Indices.:  97%|█████████▋| 20787/21401 [00:23<00:00, 920.96it/s]Selecting Coreset Indices.:  98%|█████████▊| 20880/21401 [00:24<00:00, 921.30it/s]Selecting Coreset Indices.:  98%|█████████▊| 20973/21401 [00:24<00:00, 922.79it/s]Selecting Coreset Indices.:  98%|█████████▊| 21066/21401 [00:24<00:00, 920.31it/s]Selecting Coreset Indices.:  99%|█████████▉| 21159/21401 [00:24<00:00, 921.98it/s]Selecting Coreset Indices.:  99%|█████████▉| 21252/21401 [00:24<00:00, 923.00it/s]Selecting Coreset Indices.: 100%|█████████▉| 21345/21401 [00:24<00:00, 919.44it/s]Selecting Coreset Indices.: 100%|██████████| 21401/21401 [00:24<00:00, 870.46it/s]
+2026-12-07 17:05:18,293 Test predictions: 2/83
+2026-12-07 17:05:18,308 Test predictions: 4/83
+2026-12-07 17:05:18,323 Test predictions: 6/83
+2026-12-07 17:05:18,338 Test predictions: 8/83
+2026-12-07 17:05:18,356 Test predictions: 10/83
+2026-12-07 17:05:18,374 Test predictions: 12/83
+2026-12-07 17:05:18,389 Test predictions: 14/83
+2026-12-07 17:05:18,405 Test predictions: 16/83
+2026-12-07 17:05:18,420 Test predictions: 18/83
+2026-12-07 17:05:18,436 Test predictions: 20/83
+2026-12-07 17:05:18,452 Test predictions: 22/83
+2026-12-07 17:05:18,468 Test predictions: 24/83
+2026-12-07 17:05:18,489 Test predictions: 26/83
+2026-12-07 17:05:18,504 Test predictions: 28/83
+2026-12-07 17:05:18,518 Test predictions: 30/83
+2026-12-07 17:05:18,536 Test predictions: 32/83
+2026-12-07 17:05:18,550 Test predictions: 34/83
+2026-12-07 17:05:18,566 Test predictions: 36/83
+2026-12-07 17:05:18,580 Test predictions: 38/83
+2026-12-07 17:05:18,597 Test predictions: 40/83
+2026-12-07 17:05:18,611 Test predictions: 42/83
+2026-12-07 17:05:18,630 Test predictions: 44/83
+2026-12-07 17:05:18,645 Test predictions: 46/83
+2026-12-07 17:05:18,660 Test predictions: 48/83
+2026-12-07 17:05:18,676 Test predictions: 50/83
+2026-12-07 17:05:18,691 Test predictions: 52/83
+2026-12-07 17:05:18,706 Test predictions: 54/83
+2026-12-07 17:05:18,721 Test predictions: 56/83
+2026-12-07 17:05:18,741 Test predictions: 58/83
+2026-12-07 17:05:18,756 Test predictions: 60/83
+2026-12-07 17:05:18,771 Test predictions: 62/83
+2026-12-07 17:05:18,786 Test predictions: 64/83
+2026-12-07 17:05:18,802 Test predictions: 66/83
+2026-12-07 17:05:18,818 Test predictions: 68/83
+2026-12-07 17:05:18,835 Test predictions: 70/83
+2026-12-07 17:05:18,848 Test predictions: 72/83
+2026-12-07 17:05:18,863 Test predictions: 74/83
+2026-12-07 17:05:18,877 Test predictions: 76/83
+2026-12-07 17:05:18,891 Test predictions: 78/83
+2026-12-07 17:05:18,905 Test predictions: 80/83
+2026-12-07 17:05:18,920 Test predictions: 82/83
+2026-12-07 17:05:18,948 Test predictions: 83/83
+2026-12-07 17:05:50,033 Results: {'image_auroc': 1.0, 'pixel_auroc': 0.9871071535119292, 'aupro_30': 0.9594513773918152, 'fit_seconds': 25.311733620999803, 'inference_seconds': 1.1242931870001485, 'seconds_per_image': 0.01354570104819456, 'images_per_second': 73.82415988970058, 'metric_seconds': 29.411746834999576, 'fit_peak_gpu_allocated_mib': 940.15869140625, 'inference_peak_gpu_allocated_mib': 410.21337890625}

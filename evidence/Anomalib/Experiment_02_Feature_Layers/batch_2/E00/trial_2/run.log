@@ -1,0 +1,154 @@
+2026-12-07 17:12:58,077 GPU=NVIDIA GeForce RTX 5070 Ti torch=2.11.0+cu128 CUDA=12.8 Anomalib=2.2.0
+2026-12-07 17:12:58,088 Initializing Patchcore model.
+2026-12-07 17:12:58,608 Loading pretrained weights from Hugging Face hub (timm/wide_resnet50_2.racm_in1k)
+2026-12-07 17:12:58,613 [timm/wide_resnet50_2.racm_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2026-12-07 17:12:58,632 Missing keys (fc.weight, fc.bias) discovered while loading pretrained weights. This is expected if model is being adapted.
+2026-12-07 17:12:59,188 Normal images embedded: 2/209
+2026-12-07 17:12:59,196 Normal images embedded: 4/209
+2026-12-07 17:12:59,203 Normal images embedded: 6/209
+2026-12-07 17:12:59,213 Normal images embedded: 8/209
+2026-12-07 17:12:59,221 Normal images embedded: 10/209
+2026-12-07 17:12:59,232 Normal images embedded: 12/209
+2026-12-07 17:12:59,245 Normal images embedded: 14/209
+2026-12-07 17:12:59,252 Normal images embedded: 16/209
+2026-12-07 17:12:59,262 Normal images embedded: 18/209
+2026-12-07 17:12:59,268 Normal images embedded: 20/209
+2026-12-07 17:12:59,279 Normal images embedded: 22/209
+2026-12-07 17:12:59,293 Normal images embedded: 24/209
+2026-12-07 17:12:59,302 Normal images embedded: 26/209
+2026-12-07 17:12:59,311 Normal images embedded: 28/209
+2026-12-07 17:12:59,319 Normal images embedded: 30/209
+2026-12-07 17:12:59,328 Normal images embedded: 32/209
+2026-12-07 17:12:59,337 Normal images embedded: 34/209
+2026-12-07 17:12:59,346 Normal images embedded: 36/209
+2026-12-07 17:12:59,355 Normal images embedded: 38/209
+2026-12-07 17:12:59,362 Normal images embedded: 40/209
+2026-12-07 17:12:59,372 Normal images embedded: 42/209
+2026-12-07 17:12:59,391 Normal images embedded: 44/209
+2026-12-07 17:12:59,398 Normal images embedded: 46/209
+2026-12-07 17:12:59,408 Normal images embedded: 48/209
+2026-12-07 17:12:59,415 Normal images embedded: 50/209
+2026-12-07 17:12:59,436 Normal images embedded: 52/209
+2026-12-07 17:12:59,451 Normal images embedded: 54/209
+2026-12-07 17:12:59,460 Normal images embedded: 56/209
+2026-12-07 17:12:59,470 Normal images embedded: 58/209
+2026-12-07 17:12:59,485 Normal images embedded: 60/209
+2026-12-07 17:12:59,493 Normal images embedded: 62/209
+2026-12-07 17:12:59,502 Normal images embedded: 64/209
+2026-12-07 17:12:59,513 Normal images embedded: 66/209
+2026-12-07 17:12:59,532 Normal images embedded: 68/209
+2026-12-07 17:12:59,540 Normal images embedded: 70/209
+2026-12-07 17:12:59,548 Normal images embedded: 72/209
+2026-12-07 17:12:59,557 Normal images embedded: 74/209
+2026-12-07 17:12:59,577 Normal images embedded: 76/209
+2026-12-07 17:12:59,588 Normal images embedded: 78/209
+2026-12-07 17:12:59,594 Normal images embedded: 80/209
+2026-12-07 17:12:59,601 Normal images embedded: 82/209
+2026-12-07 17:12:59,626 Normal images embedded: 84/209
+2026-12-07 17:12:59,634 Normal images embedded: 86/209
+2026-12-07 17:12:59,641 Normal images embedded: 88/209
+2026-12-07 17:12:59,651 Normal images embedded: 90/209
+2026-12-07 17:12:59,675 Normal images embedded: 92/209
+2026-12-07 17:12:59,685 Normal images embedded: 94/209
+2026-12-07 17:12:59,694 Normal images embedded: 96/209
+2026-12-07 17:12:59,702 Normal images embedded: 98/209
+2026-12-07 17:12:59,720 Normal images embedded: 100/209
+2026-12-07 17:12:59,730 Normal images embedded: 102/209
+2026-12-07 17:12:59,738 Normal images embedded: 104/209
+2026-12-07 17:12:59,746 Normal images embedded: 106/209
+2026-12-07 17:12:59,768 Normal images embedded: 108/209
+2026-12-07 17:12:59,777 Normal images embedded: 110/209
+2026-12-07 17:12:59,784 Normal images embedded: 112/209
+2026-12-07 17:12:59,794 Normal images embedded: 114/209
+2026-12-07 17:12:59,822 Normal images embedded: 116/209
+2026-12-07 17:12:59,833 Normal images embedded: 118/209
+2026-12-07 17:12:59,842 Normal images embedded: 120/209
+2026-12-07 17:12:59,849 Normal images embedded: 122/209
+2026-12-07 17:12:59,863 Normal images embedded: 124/209
+2026-12-07 17:12:59,875 Normal images embedded: 126/209
+2026-12-07 17:12:59,885 Normal images embedded: 128/209
+2026-12-07 17:12:59,900 Normal images embedded: 130/209
+2026-12-07 17:12:59,910 Normal images embedded: 132/209
+2026-12-07 17:12:59,922 Normal images embedded: 134/209
+2026-12-07 17:12:59,929 Normal images embedded: 136/209
+2026-12-07 17:12:59,939 Normal images embedded: 138/209
+2026-12-07 17:12:59,958 Normal images embedded: 140/209
+2026-12-07 17:12:59,975 Normal images embedded: 142/209
+2026-12-07 17:12:59,983 Normal images embedded: 144/209
+2026-12-07 17:12:59,991 Normal images embedded: 146/209
+2026-12-07 17:13:00,005 Normal images embedded: 148/209
+2026-12-07 17:13:00,026 Normal images embedded: 150/209
+2026-12-07 17:13:00,035 Normal images embedded: 152/209
+2026-12-07 17:13:00,043 Normal images embedded: 154/209
+2026-12-07 17:13:00,053 Normal images embedded: 156/209
+2026-12-07 17:13:00,074 Normal images embedded: 158/209
+2026-12-07 17:13:00,083 Normal images embedded: 160/209
+2026-12-07 17:13:00,091 Normal images embedded: 162/209
+2026-12-07 17:13:00,103 Normal images embedded: 164/209
+2026-12-07 17:13:00,125 Normal images embedded: 166/209
+2026-12-07 17:13:00,137 Normal images embedded: 168/209
+2026-12-07 17:13:00,144 Normal images embedded: 170/209
+2026-12-07 17:13:00,152 Normal images embedded: 172/209
+2026-12-07 17:13:00,177 Normal images embedded: 174/209
+2026-12-07 17:13:00,186 Normal images embedded: 176/209
+2026-12-07 17:13:00,193 Normal images embedded: 178/209
+2026-12-07 17:13:00,202 Normal images embedded: 180/209
+2026-12-07 17:13:00,221 Normal images embedded: 182/209
+2026-12-07 17:13:00,230 Normal images embedded: 184/209
+2026-12-07 17:13:00,238 Normal images embedded: 186/209
+2026-12-07 17:13:00,246 Normal images embedded: 188/209
+2026-12-07 17:13:00,269 Normal images embedded: 190/209
+2026-12-07 17:13:00,279 Normal images embedded: 192/209
+2026-12-07 17:13:00,288 Normal images embedded: 194/209
+2026-12-07 17:13:00,297 Normal images embedded: 196/209
+2026-12-07 17:13:00,319 Normal images embedded: 198/209
+2026-12-07 17:13:00,326 Normal images embedded: 200/209
+2026-12-07 17:13:00,333 Normal images embedded: 202/209
+2026-12-07 17:13:00,343 Normal images embedded: 204/209
+2026-12-07 17:13:00,358 Normal images embedded: 206/209
+2026-12-07 17:13:00,363 Normal images embedded: 208/209
+2026-12-07 17:13:00,418 Normal images embedded: 209/209
+2026-12-07 17:13:00,432 Applying core-set subsampling to get the embedding.
+2026-12-07 17:13:25,610 Test predictions: 2/83
+2026-12-07 17:13:25,630 Test predictions: 4/83
+2026-12-07 17:13:25,651 Test predictions: 6/83
+2026-12-07 17:13:25,672 Test predictions: 8/83
+2026-12-07 17:13:25,692 Test predictions: 10/83
+2026-12-07 17:13:25,711 Test predictions: 12/83
+2026-12-07 17:13:25,731 Test predictions: 14/83
+2026-12-07 17:13:25,752 Test predictions: 16/83
+2026-12-07 17:13:25,772 Test predictions: 18/83
+2026-12-07 17:13:25,792 Test predictions: 20/83
+2026-12-07 17:13:25,811 Test predictions: 22/83
+2026-12-07 17:13:25,831 Test predictions: 24/83
+2026-12-07 17:13:25,853 Test predictions: 26/83
+2026-12-07 17:13:25,875 Test predictions: 28/83
+2026-12-07 17:13:25,896 Test predictions: 30/83
+2026-12-07 17:13:25,915 Test predictions: 32/83
+2026-12-07 17:13:25,937 Test predictions: 34/83
+2026-12-07 17:13:25,958 Test predictions: 36/83
+2026-12-07 17:13:25,978 Test predictions: 38/83
+2026-12-07 17:13:25,998 Test predictions: 40/83
+2026-12-07 17:13:26,019 Test predictions: 42/83
+2026-12-07 17:13:26,039 Test predictions: 44/83
+2026-12-07 17:13:26,059 Test predictions: 46/83
+2026-12-07 17:13:26,080 Test predictions: 48/83
+2026-12-07 17:13:26,101 Test predictions: 50/83
+2026-12-07 17:13:26,121 Test predictions: 52/83
+2026-12-07 17:13:26,141 Test predictions: 54/83
+2026-12-07 17:13:26,165 Test predictions: 56/83
+2026-12-07 17:13:26,184 Test predictions: 58/83
+2026-12-07 17:13:26,205 Test predictions: 60/83
+2026-12-07 17:13:26,225 Test predictions: 62/83
+2026-12-07 17:13:26,245 Test predictions: 64/83
+2026-12-07 17:13:26,264 Test predictions: 66/83
+2026-12-07 17:13:26,285 Test predictions: 68/83
+2026-12-07 17:13:26,305 Test predictions: 70/83
+2026-12-07 17:13:26,324 Test predictions: 72/83
+2026-12-07 17:13:26,343 Test predictions: 74/83
+2026-12-07 17:13:26,363 Test predictions: 76/83
+2026-12-07 17:13:26,382 Test predictions: 78/83
+2026-12-07 17:13:26,402 Test predictions: 80/83
+2026-12-07 17:13:26,422 Test predictions: 82/83
+2026-12-07 17:13:26,434 Test predictions: 83/83
+2026-12-07 17:13:57,704 Results: {'image_auroc': 1.0, 'pixel_auroc': 0.9840609159193685, 'aupro_30': 0.9397798776626587, 'fit_seconds': 25.053735666999728, 'inference_seconds': 1.2439906129998235, 'seconds_per_image': 0.014987838710841247, 'images_per_second': 66.72076069758235, 'metric_seconds': 29.521329299000172, 'fit_peak_gpu_allocated_mib': 2605.02099609375, 'inference_peak_gpu_allocated_mib': 585.0234375}

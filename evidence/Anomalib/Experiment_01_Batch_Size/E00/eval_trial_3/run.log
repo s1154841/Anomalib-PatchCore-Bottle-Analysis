@@ -1,0 +1,7 @@
+2026-12-07 16:46:00,475 GPU=NVIDIA GeForce RTX 5070 Ti torch=2.11.0+cu128 CUDA=12.8 Anomalib=2.2.0
+2026-12-07 16:46:00,485 Initializing Patchcore model.
+2026-12-07 16:46:01,266 Reused checkpoint results/Anomalib/Bottle_PatchCore_Baseline_Verified/patchcore.pt
+2026-12-07 16:46:02,962 Test predictions: 32/83
+2026-12-07 16:46:03,219 Test predictions: 64/83
+2026-12-07 16:46:03,380 Test predictions: 83/83
+2026-12-07 16:46:34,188 Results: {'image_auroc': 1.0, 'pixel_auroc': 0.9840633024502229, 'aupro_30': 0.9397236704826355, 'fit_seconds': None, 'inference_seconds': 2.0142150849999325, 'seconds_per_image': 0.02426765162650521, 'images_per_second': 41.20711865287355, 'metric_seconds': 29.22611550900001, 'fit_peak_gpu_allocated_mib': None, 'inference_peak_gpu_allocated_mib': 5903.353515625}

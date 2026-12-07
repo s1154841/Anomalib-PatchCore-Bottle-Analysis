@@ -1,0 +1,63 @@
+2026-12-07 16:29:38,358 GPU=NVIDIA GeForce RTX 5070 Ti torch=2.11.0+cu128 CUDA=12.8 Anomalib=2.2.0
+2026-12-07 16:29:38,369 Initializing Patchcore model.
+2026-12-07 16:29:38,906 Loading pretrained weights from Hugging Face hub (timm/wide_resnet50_2.racm_in1k)
+2026-12-07 16:29:38,912 [timm/wide_resnet50_2.racm_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2026-12-07 16:29:38,931 Missing keys (fc.weight, fc.bias) discovered while loading pretrained weights. This is expected if model is being adapted.
+2026-12-07 16:29:39,563 Normal images embedded: 4/209
+2026-12-07 16:29:39,574 Normal images embedded: 8/209
+2026-12-07 16:29:39,586 Normal images embedded: 12/209
+2026-12-07 16:29:39,598 Normal images embedded: 16/209
+2026-12-07 16:29:39,608 Normal images embedded: 20/209
+2026-12-07 16:29:39,621 Normal images embedded: 24/209
+2026-12-07 16:29:39,635 Normal images embedded: 28/209
+2026-12-07 16:29:39,651 Normal images embedded: 32/209
+2026-12-07 16:29:39,667 Normal images embedded: 36/209
+2026-12-07 16:29:39,679 Normal images embedded: 40/209
+2026-12-07 16:29:39,691 Normal images embedded: 44/209
+2026-12-07 16:29:39,702 Normal images embedded: 48/209
+2026-12-07 16:29:39,716 Normal images embedded: 52/209
+2026-12-07 16:29:39,766 Normal images embedded: 56/209
+2026-12-07 16:29:39,783 Normal images embedded: 60/209
+2026-12-07 16:29:39,794 Normal images embedded: 64/209
+2026-12-07 16:29:39,809 Normal images embedded: 68/209
+2026-12-07 16:29:39,855 Normal images embedded: 72/209
+2026-12-07 16:29:39,885 Normal images embedded: 76/209
+2026-12-07 16:29:39,905 Normal images embedded: 80/209
+2026-12-07 16:29:39,919 Normal images embedded: 84/209
+2026-12-07 16:29:39,946 Normal images embedded: 88/209
+2026-12-07 16:29:39,972 Normal images embedded: 92/209
+2026-12-07 16:29:39,993 Normal images embedded: 96/209
+2026-12-07 16:29:40,009 Normal images embedded: 100/209
+2026-12-07 16:29:40,047 Normal images embedded: 104/209
+2026-12-07 16:29:40,066 Normal images embedded: 108/209
+2026-12-07 16:29:40,080 Normal images embedded: 112/209
+2026-12-07 16:29:40,093 Normal images embedded: 116/209
+2026-12-07 16:29:40,131 Normal images embedded: 120/209
+2026-12-07 16:29:40,158 Normal images embedded: 124/209
+2026-12-07 16:29:40,180 Normal images embedded: 128/209
+2026-12-07 16:29:40,194 Normal images embedded: 132/209
+2026-12-07 16:29:40,225 Normal images embedded: 136/209
+2026-12-07 16:29:40,259 Normal images embedded: 140/209
+2026-12-07 16:29:40,276 Normal images embedded: 144/209
+2026-12-07 16:29:40,290 Normal images embedded: 148/209
+2026-12-07 16:29:40,322 Normal images embedded: 152/209
+2026-12-07 16:29:40,349 Normal images embedded: 156/209
+2026-12-07 16:29:40,361 Normal images embedded: 160/209
+2026-12-07 16:29:40,375 Normal images embedded: 164/209
+2026-12-07 16:29:40,417 Normal images embedded: 168/209
+2026-12-07 16:29:40,436 Normal images embedded: 172/209
+2026-12-07 16:29:40,448 Normal images embedded: 176/209
+2026-12-07 16:29:40,461 Normal images embedded: 180/209
+2026-12-07 16:29:40,504 Normal images embedded: 184/209
+2026-12-07 16:29:40,537 Normal images embedded: 188/209
+2026-12-07 16:29:40,550 Normal images embedded: 192/209
+2026-12-07 16:29:40,566 Normal images embedded: 196/209
+2026-12-07 16:29:40,593 Normal images embedded: 200/209
+2026-12-07 16:29:40,620 Normal images embedded: 204/209
+2026-12-07 16:29:40,630 Normal images embedded: 208/209
+2026-12-07 16:29:40,720 Normal images embedded: 209/209
+2026-12-07 16:29:40,734 Applying core-set subsampling to get the embedding.
+2026-12-07 16:30:05,557 Test predictions: 32/83
+2026-12-07 16:30:05,823 Test predictions: 64/83
+2026-12-07 16:30:05,987 Test predictions: 83/83
+2026-12-07 16:30:37,003 Results: {'image_auroc': 1.0, 'pixel_auroc': 0.9840916729800946, 'aupro_30': 0.9394951462745667, 'fit_seconds': 24.883044257999927, 'inference_seconds': 1.7563214029999017, 'seconds_per_image': 0.021160498831324117, 'images_per_second': 47.25786513688841, 'metric_seconds': 29.44524216800005, 'fit_peak_gpu_allocated_mib': 2605.02099609375, 'inference_peak_gpu_allocated_mib': 5902.75}

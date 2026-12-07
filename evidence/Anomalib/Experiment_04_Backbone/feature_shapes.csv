@@ -1,0 +1,13 @@
+experiment_id,backbone,stage,block_type,blocks,first_block_conv2_channels,inner_3x3_channels,full_stage_output,participates_in_patchcore,returned_feature_shape,embedding_shape,patch_vector_shape
+E00,wide_resnet50_2,layer1,Bottleneck,3,128,128,1x256x64x64,True,,1x1536x32x32,1024x1536
+E00,wide_resnet50_2,layer2,Bottleneck,4,256,256,1x512x32x32,True,1x512x32x32,1x1536x32x32,1024x1536
+E00,wide_resnet50_2,layer3,Bottleneck,6,512,512,1x1024x16x16,True,1x1024x16x16,1x1536x32x32,1024x1536
+E00,wide_resnet50_2,layer4,Bottleneck,3,1024,1024,1x2048x8x8,False,,1x1536x32x32,1024x1536
+E14,resnet18,layer1,BasicBlock,2,64,64,1x64x64x64,True,,1x384x32x32,1024x384
+E14,resnet18,layer2,BasicBlock,2,128,128,1x128x32x32,True,1x128x32x32,1x384x32x32,1024x384
+E14,resnet18,layer3,BasicBlock,2,256,256,1x256x16x16,True,1x256x16x16,1x384x32x32,1024x384
+E14,resnet18,layer4,BasicBlock,2,512,512,1x512x8x8,False,,1x384x32x32,1024x384
+E15,resnet50,layer1,Bottleneck,3,64,64,1x256x64x64,True,,1x1536x32x32,1024x1536
+E15,resnet50,layer2,Bottleneck,4,128,128,1x512x32x32,True,1x512x32x32,1x1536x32x32,1024x1536
+E15,resnet50,layer3,Bottleneck,6,256,256,1x1024x16x16,True,1x1024x16x16,1x1536x32x32,1024x1536
+E15,resnet50,layer4,Bottleneck,3,512,512,1x2048x8x8,False,,1x1536x32x32,1024x1536

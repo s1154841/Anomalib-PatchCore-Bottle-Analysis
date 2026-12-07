@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EEB532 Pattern Recognition final project report on Anomalib PatchCore industrial anomaly detection.">
+  <title>EEB532 | Anomalib PatchCore Bottle 工業瑕疵偵測</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #faf9f5;
+      --white: #fffefa;
+      --ink: #172924;
+      --muted: #455b52;
+      --line: #d6dfd6;
+      --accent: #27634d;
+      --accent-light: #e9f1e8;
+      --sidebar: #152d27;
+      --on-dark: #eaf4eb;
+      --dark-muted: #baccc0;
+      --sidebar-width: 16rem;
+      --serif: Georgia, 'Times New Roman', serif;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.65 var(--sans); }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:hover { text-decoration-thickness: .14em; }
+    :focus-visible { outline: 2px solid currentColor; outline-offset: .25rem; }
+    .skip { position: fixed; z-index: 5; top: 1rem; left: 1rem; padding: .5rem 1rem; background: var(--white); transform: translateY(-200%); }
+    .skip:focus { transform: translateY(0); }
+    h1, h2, h3, p, ul, ol, dl, figure { margin: 0; }
+    h1, h2, .result h3 { font-family: var(--serif); line-height: 1.1; }
+    h1 { font-size: clamp(2.65rem, 5.2vw, 5.1rem); letter-spacing: -.055em; max-width: 14em; }
+    h1 em { display: inline-block; color: var(--accent); font-weight: 400; }
+    h2 { font-size: clamp(2rem, 3.6vw, 3.05rem); letter-spacing: -.037em; margin-bottom: 1.12rem; }
+    h3 { font-size: 1.075rem; line-height: 1.38; }
+    p + p { margin-top: .85rem; }
+    [hidden] { display: none !important; }
+
+    .sidebar {
+      position: fixed; inset: 0 auto 0 0; width: var(--sidebar-width);
+      display: flex; flex-direction: column; overflow-y: auto;
+      padding: 1.75rem 1.3rem; background: var(--sidebar); color: var(--on-dark);
+    }
+    .sidebar a { color: inherit; }
+    .brand { display: flex; gap: .85rem; align-items: center; text-decoration: none; }
+    .brand-mark { display: grid; place-items: center; width: 2.55rem; height: 2.55rem; flex: none; border-radius: .65rem; background: #c7ddc3; color: var(--sidebar); font: 700 .84rem var(--sans); letter-spacing: .035em; }
+    .brand strong, .brand small { display: block; }
+    .brand strong { font-size: .96rem; }
+    .brand small { color: var(--dark-muted); font-size: .79rem; }
+    .nav-title { margin: 1.5rem 0 .75rem; padding: 1.25rem .55rem 0; border-top: 1px solid #496159; color: var(--dark-muted); font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; }
+    .nav-list { list-style: none; padding: 0; display: grid; gap: .12rem; }
+    .nav-list a { display: block; padding: .38rem .58rem; border-radius: .3rem; font-size: .89rem; text-decoration: none; }
+    .nav-list a:hover, .nav-list a[aria-current="location"] { background: #304941; }
+    .sidebar-note { margin-top: auto; padding: 1.12rem .55rem 0; color: var(--dark-muted); font-size: .84rem; }
+    .sidebar-note p { padding-top: 1rem; border-top: 1px solid #496159; }
+    .sidebar-note strong { color: var(--on-dark); }
+    .menu-toggle { display: none; }
+    main { margin-left: var(--sidebar-width); }
+    .report { width: min(100% - 5.5rem, 63rem); margin: auto; }
+    section { padding-block: clamp(2.6rem, 5.5vw, 4.6rem); border-bottom: 1px solid var(--line); scroll-margin-top: 1.1rem; }
+    .overview { padding-top: clamp(3rem, 7.3vw, 6.1rem); }
+    .eyebrow { margin-bottom: 1.05rem; color: var(--accent); font-size: .78rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    .lead { max-width: 40rem; margin-top: 1.65rem; font-size: clamp(1.08rem, 2vw, 1.3rem); color: var(--muted); }
+    .meta { display: flex; flex-wrap: wrap; gap: .6rem 1.7rem; margin: 1.6rem 0 1.65rem; font-size: .9rem; }
+    .meta div { display: flex; flex-wrap: wrap; gap: .24rem .5rem; }
+    dt { font-weight: 700; }
+    dd { margin: 0; color: var(--muted); }
+    .note { padding: 1.02rem 1.2rem; border-left: .25rem solid var(--accent); border-radius: 0 .55rem .55rem 0; background: var(--accent-light); }
+    .note p { margin-top: .35rem; }
+    .intro { max-width: 49rem; color: var(--muted); }
+    .columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+    .panel { padding: 1.1rem 1.25rem; background: var(--white); border: 1px solid var(--line); border-radius: .55rem; }
+    .panel p { margin-top: .45rem; }
+    .tag { color: var(--accent); font-size: .8rem; font-weight: 750; letter-spacing: .075em; text-transform: uppercase; }
+    .panel .tag { margin: 0 0 .3rem; }
+    .profile { margin-top: .8rem; }
+    .profile div { padding: .56rem 0; }
+    .profile div + div { border-top: 1px solid var(--line); }
+    .profile dd { overflow-wrap: anywhere; }
+    .panel ul, .steps, .references { padding-left: 1.25rem; }
+    .panel ul { margin-top: .55rem; }
+    li + li { margin-top: .35rem; }
+    .nav-list li + li { margin: 0; }
+    .flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .65rem; list-style: none; margin: 1.3rem 0; padding: 0; counter-reset: flow; }
+    .flow li { margin: 0; padding: .8rem .9rem; border: 1px solid var(--line); border-radius: .45rem; background: var(--accent-light); counter-increment: flow; }
+    .flow li::before { content: counter(flow, decimal-leading-zero); color: var(--accent); font-size: .78rem; font-weight: 750; display: block; }
+    .flow strong { display: block; }
+    .flow span { display: block; font-size: .89rem; color: var(--muted); }
+    .method-details { margin-top: 1.25rem; }
+    .table-wrap { margin-top: .65rem; overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; background: var(--white); }
+    th, td { padding: .68rem .85rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+    thead th { background: var(--accent-light); }
+    .result-list { display: grid; gap: 1.15rem; margin-top: 1.3rem; }
+    .result { padding: 1.2rem 1.35rem 1.35rem; border: 1px solid var(--line); background: var(--white); border-radius: .65rem; }
+    .result h3 { margin-top: .28rem; font-size: clamp(1.37rem, 2.6vw, 1.8rem); }
+    .result figure { margin-top: .9rem; }
+    .placeholder {
+      min-height: 9rem; display: grid; align-content: center; justify-items: center; gap: .32rem;
+      text-align: center; padding: 1.25rem; border-radius: .42rem; color: var(--muted); border: 1px dashed #9eafa2;
+      background: repeating-linear-gradient(90deg, transparent 0 calc(12.5% - 1px), #dfE8df calc(12.5% - 1px) 12.5%), #f5f8f2;
+    }
+    .placeholder span { background: #f5f8f2; padding-inline: .45rem; }
+    .placeholder strong { color: var(--ink); }
+    .figure-link { display: block; }
+    .figure-link img { display: block; width: 100%; max-height: 36rem; object-fit: contain; background: #f2f5ef; border-radius: .42rem; }
+    figcaption { margin-top: .65rem; color: var(--muted); font-size: .92rem; }
+    .writeups { display: grid; gap: .8rem; margin-top: 1.25rem; }
+    .steps, .references { margin-top: .65rem; }
+    .steps li { padding: .12rem 0; }
+    pre { overflow-x: auto; padding: .95rem 1.15rem; margin: 1rem 0; border-radius: .55rem; background: var(--sidebar); color: var(--on-dark); }
+    code { font-family: ui-monospace, Consolas, monospace; font-size: .87em; overflow-wrap: anywhere; }
+    pre code { overflow-wrap: normal; }
+    .resources { margin-top: 1.2rem; }
+    .resources ul { list-style: none; padding: 0; margin-top: .45rem; display: grid; gap: .3rem; }
+    .resources li { margin: 0; }
+    .resources span { color: var(--muted); }
+    footer { padding: 1.35rem 0 2.65rem; font-size: .88rem; color: var(--muted); }
+    @media (max-width: 63rem) {
+      .report { width: min(100% - 3.5rem, 63rem); }
+      .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 48rem) {
+      .sidebar { position: static; width: auto; display: block; padding: .8rem 1rem; }
+      .sidebar-top { display: flex; align-items: center; justify-content: space-between; gap: .8rem; }
+      .menu-toggle { display: inline-block; background: transparent; color: inherit; border: 1px solid #82998b; border-radius: .35rem; padding: .43rem .7rem; font: inherit; font-size: .88rem; cursor: pointer; }
+      .nav-title { display: none; }
+      .nav-list { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: .75rem; }
+      .sidebar nav[data-collapsed="true"] { display: none; }
+      .sidebar-note { display: none; }
+      main { margin-left: 0; }
+      .report { width: calc(100% - 2rem); }
+    }
+    @media (max-width: 31rem) {
+      .columns { grid-template-columns: 1fr; }
+      .meta div { display: block; }
+      .result { padding: .85rem; }
+    }
+    @media print {
+      .sidebar, .skip { display: none; }
+      main { margin-left: 0; }
+      .report { width: 100%; }
+      section { padding: 1rem 0; break-inside: auto; }
+      h2, h3 { break-after: avoid; }
+      .panel, figure, tr { break-inside: avoid; }
+      pre { white-space: pre-wrap; background: #f1f1f1; color: #182522; }
+      body { background: white; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#overview">Skip to report</a>
+  <aside class="sidebar" aria-label="Report navigation">
+    <div class="sidebar-top">
+      <a class="brand" href="#overview">
+        <span class="brand-mark" aria-hidden="true">PR</span>
+        <span><strong>EEB532 Final Project</strong><small>Pattern Recognition</small></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="report-nav" aria-expanded="true" hidden>Contents</button>
+    </div>
+
+    <nav id="report-nav" aria-label="Report sections">
+      <p class="nav-title">Project report</p>
+      <ol class="nav-list">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#questions">Research questions</a></li>
+        <li><a href="#dataset">Dataset</a></li>
+        <li><a href="#methods">Methodology</a></li>
+        <li><a href="#results">Results &amp; figures</a></li>
+        <li><a href="#discussion">Discussion</a></li>
+        <li><a href="#learning">What I learned</a></li>
+        <li><a href="#conclusion">Conclusion</a></li>
+        <li><a href="#reproduce">Reproduce</a></li>
+        <li><a href="#references">References</a></li>
+      </ol>
+    </nav>
+
+    <div class="sidebar-note"><p><strong>Individual project</strong><br>Industrial Anomaly Detection</p></div>
+  </aside>
+
+
+<main><article class="report">
+<section class="overview" id="overview"><p class="eyebrow">EEB532 · Pattern Recognition · Final Project</p>
+<h1 id="report-title">Industrial anomaly detection <em>with Anomalib PatchCore</em></h1>
+<p class="lead">工業瑕疵偵測與輕量化：以 MVTec AD Bottle 為例，研究模型參數如何影響異常定位、推論效率與記憶體成本。</p>
+<dl class="meta"><div><dt>Student</dt><dd>姓名：繳交前填寫</dd></div><div><dt>Student ID</dt><dd>學號：繳交前確認（GitHub：s1154841）</dd></div><div><dt>Tools</dt><dd>Python 3.12 · PyTorch 2.11 · Anomalib 2.2.0 · RTX 5070 Ti</dd></div></dl>
+<div class="note"><strong>核心發現</strong><p>E17 配置在本 Bottle 切分的平均 AUPRO 提高 1.9099 個百分點，推論 GPU 峰值下降 93.24%。本研究比較已完成的 Baseline、五項實驗及 92 次正式量測，不宣稱對未見資料的泛化。</p></div></section>
+<section id="questions"><p class="eyebrow">Background</p><h2>Introduction｜研究問題</h2><p class="intro">工業瑕疵資料稀少，PatchCore 以正常訓練影像建立局部特徵記憶庫，利用測試 patch 與正常記憶庫的距離判斷異常。研究以官方 Anomalib 2.2.0 為基礎，控制單一變因以分析結果，而非重新設計全新模型。</p><div class="columns"><div class="panel"><p class="tag">Research question 1</p><h3>哪些參數影響定位精度？</h3><p>比較 feature layers、coreset ratio 與 backbone；以 Pixel AUROC、AUPRO、分瑕疵結果與熱圖檢視定位差異。</p></div><div class="panel"><p class="tag">Research question 2</p><h3>能否以更少資源維持或改善精度？</h3><p>控制 train/eval batch、量測建庫與推論時間、GPU 峰值及 Bank 容量，建立 Pareto 比較。</p></div></div></section>
+<section id="dataset"><p class="eyebrow">Data</p><h2>Dataset and preparation｜資料集</h2><div class="columns"><div class="panel"><h3>Data profile</h3><dl class="profile"><div><dt>Source</dt><dd><a href="https://www.mvtec.com/company/research/datasets/mvtec-ad">MVTec AD Bottle</a> · CC BY-NC-SA 4.0</dd></div><div><dt>Train</dt><dd>209 張正常影像（train/good）</dd></div><div><dt>Test</dt><dd>83 張：正常 20、大破損 20、小破損 22、污染 21</dd></div><div><dt>Input</dt><dd>RGB 3×256×256</dd></div></dl></div><div class="panel"><h3>Preprocessing</h3><ul><li>Resize 至 256×256、ImageNet normalization。</li><li>固定資料清單、順序及 seed；不使用測試圖建庫。</li><li>測試標籤與遮罩只參與評估；正常圖採零遮罩。</li></ul><p><a href="datasets/bottle/README.md">資料集目錄與取得方式</a> · <a href="evidence/Anomalib/Bottle_PatchCore_Baseline_Verified/manifest.csv">實際切分清單</a></p></div></div></section>
+<section id="methods"><p class="eyebrow">Approach</p><h2>Methodology｜PatchCore 流程</h2><ol class="flow"><li><strong>Prepare data</strong><span>209 張正常圖</span></li><li><strong>Extract features</strong><span>固定 CNN、3×3 平均池化、插值對齊及串接</span></li><li><strong>Build memory bank</strong><span>KCenterGreedy 代表點選取</span></li><li><strong>Detect anomalies</strong><span>最近鄰距離、影像重加權、熱圖</span></li></ol>
+<div class="columns"><div class="panel"><h3>特徵與記憶庫</h3><p>Baseline 擷取 WideResNet50-2 的 layer2、layer3，對齊 32×32 網格後串接 1536 維；每張有 1024 patches。取樣前 214016 個向量，10% Coreset 保留 21401 個。Sparse Random Projection 將特徵投影至 303 維供選點，但 Bank 保存原維度。</p></div><div class="panel"><h3>異常分數與評估</h3><p>最近正常 patch 的歐氏距離為 patch 分數；影像分數使用最大分數與 9 鄰域支持點重加權，熱圖插值後做高斯平滑。Image AUROC 衡量影像級排序，Pixel AUROC 衡量像素級排序，AUPRO@30% 衡量低假陽性區間的區域覆蓋。AUROC 不是固定閾值準確率。</p></div></div>
+<h3>Training configuration</h3><div class="table-wrap"><table><thead><tr><th scope="col">設定</th><th scope="col">Baseline / 實驗範圍</th></tr></thead><tbody><tr><td>Backbone</td><td>WideResNet50-2；對照 ResNet18、ResNet50</td></tr><tr><td>Layers</td><td>L2+L3；對照 L2、L3、L1+L2、L3+L4</td></tr><tr><td>Coreset ratio</td><td>10%；對照 1%、5%、20%</td></tr><tr><td>Train / eval batch</td><td>32/32；不同 batch 依實驗設定</td></tr><tr><td>Seed</td><td>0；Exp5 新增 seed 1、2</td></tr><tr><td>Training</td><td>凍結預訓練 backbone，無反向傳播、optimizer 或 learning rate</td></tr><tr><td>Environment</td><td>RTX 5070 Ti、CUDA 12.8、Anomalib 2.2.0、timm 1.0.31</td></tr></tbody></table></div>
+<p>令 P=H×W、D=特徵維度、M=floor(r×209×P)、B=batch。float32 Bank 容量為 4MD bytes；單一距離矩陣為 4BPM bytes。因此 batch、網格密度與 coreset 比例會改變搜尋峰值。實際 GPU 峰值另包含暫存張量及模型。</p><p><a href="docs/CODE_GUIDE.md">原始碼追蹤及參數修改位置</a></p></section>
+<section id="results"><p class="eyebrow">Results</p><h2>Results and analysis｜實驗結果</h2><p class="intro">使用相同資料切分，五項控制變因與組合實驗共 92 筆正式量測；另有 3 筆容量預檢跳過記錄，診斷重放獨立統計。</p><div class="result-list"><article class="result" id="figure-01"><p class="tag">Figure 1 · Baseline</p><h3>Baseline：正常與三類異常熱圖</h3><figure><a class="figure-link" href="evidence/Anomalib/Bottle_PatchCore_Baseline_Verified/heatmaps.png"><img src="evidence/Anomalib/Bottle_PatchCore_Baseline_Verified/heatmaps.png" alt="Baseline：正常與三類異常熱圖" loading="lazy"></a><figcaption>E00：Image AUROC 100%、Pixel AUROC 98.4063%、AUPRO@30% 93.9724%。地面真值遮罩只用於評估。 <a href="evidence/Anomalib/Bottle_PatchCore_Baseline_Verified/metrics.csv">原始實測 CSV</a></figcaption></figure></article><article class="result" id="figure-02"><p class="tag">Figure 2 · Experiment 1</p><h3>Batch size 如何影響 GPU 記憶體？</h3><figure><a class="figure-link" href="evidence/Anomalib/Experiment_01_Batch_Size/gpu_memory_comparison.png"><img src="evidence/Anomalib/Experiment_01_Batch_Size/gpu_memory_comparison.png" alt="Batch size 如何影響 GPU 記憶體？" loading="lazy"></a><figcaption>固定 E00 checkpoint，eval batch 32→4：推論峰值 5903.4→940.0 MiB；83 張耗時 2.013→1.627 秒。精度近乎不變。 <a href="evidence/Anomalib/Experiment_01_Batch_Size/summary.csv">原始實測 CSV</a></figcaption></figure></article><article class="result" id="figure-03"><p class="tag">Figure 3 · Experiment 2</p><h3>特徵層的空間解析度與定位表現</h3><figure><a class="figure-link" href="evidence/Anomalib/Experiment_02_Feature_Layers/auroc_comparison.png"><img src="evidence/Anomalib/Experiment_02_Feature_Layers/auroc_comparison.png" alt="特徵層的空間解析度與定位表現" loading="lazy"></a><figcaption>共同 batch 2：layer1+2 的 AUPRO 96.3522% 最高，layer2 為 95.9451%，但前者建庫 399.87 秒，後者 25.25 秒。layer1+2 的 batch 32 因容量預檢跳過，不能視為實際 OOM。 <a href="evidence/Anomalib/Experiment_02_Feature_Layers/summary.csv">原始實測 CSV</a></figcaption></figure></article><article class="result" id="figure-04"><p class="tag">Figure 4 · Experiment 3</p><h3>Coreset 比例與正常特徵覆蓋</h3><figure><a class="figure-link" href="evidence/Anomalib/Experiment_03_Coreset_Ratio/coreset_coverage_comparison.png"><img src="evidence/Anomalib/Experiment_03_Coreset_Ratio/coreset_coverage_comparison.png" alt="Coreset 比例與正常特徵覆蓋" loading="lazy"></a><figcaption>對固定 4096 個正常訓練 patches，ratio 1%→20% 的平均最近 L2 距離 18.9814→9.4307。正常特徵覆蓋變佳，不代表測試 AUPRO 單調提升。 <a href="evidence/Anomalib/Experiment_03_Coreset_Ratio/summary.csv">原始實測 CSV</a></figcaption></figure></article><article class="result" id="figure-05"><p class="tag">Figure 5 · Experiment 4</p><h3>Backbone：整體時間不只由卷積決定</h3><figure><a class="figure-link" href="evidence/Anomalib/Experiment_04_Backbone/runtime_comparison.png"><img src="evidence/Anomalib/Experiment_04_Backbone/runtime_comparison.png" alt="Backbone：整體時間不只由卷積決定" loading="lazy"></a><figcaption>ResNet18 擷取器卷積 1.832 GMAC／張，WideResNet50-2 為 11.999；三組建庫仍約 24–25 秒，因 Coreset 取樣約 22.6–22.7 秒。 <a href="evidence/Anomalib/Experiment_04_Backbone/summary.csv">原始實測 CSV</a></figcaption></figure></article><article class="result" id="figure-06"><p class="tag">Figure 6 · Experiment 5</p><h3>輕量化配置：精度與效率的取捨</h3><figure><a class="figure-link" href="evidence/Anomalib/Experiment_05_Lightweight_PatchCore/accuracy_efficiency_tradeoff.png"><img src="evidence/Anomalib/Experiment_05_Lightweight_PatchCore/accuracy_efficiency_tradeoff.png" alt="輕量化配置：精度與效率的取捨" loading="lazy"></a><figcaption>E17 跨 seed 平均 AUPRO 95.8461%，較 E00 高 1.9099 個百分點；seed 0 推論 GPU 峰值降低 93.24%，推論耗時降低 44.17%。 <a href="evidence/Anomalib/Experiment_05_Lightweight_PatchCore/summary.csv">原始實測 CSV</a></figcaption></figure></article><article class="result" id="figure-07"><p class="tag">Figure 7 · Experiment 5</p><h3>固定樣本的瑕疵定位比較</h3><figure><a class="figure-link" href="evidence/Anomalib/Experiment_05_Lightweight_PatchCore/heatmap_comparison.png"><img src="evidence/Anomalib/Experiment_05_Lightweight_PatchCore/heatmap_comparison.png" alt="固定樣本的瑕疵定位比較" loading="lazy"></a><figcaption>同一影像、共色階比較不同配置。三類分瑕疵數據顯示 E18 的污染定位弱於 E00；須與遮罩指標共同判讀。 <a href="evidence/Anomalib/Experiment_05_Lightweight_PatchCore/summary.csv">原始實測 CSV</a></figcaption></figure></article></div><h3>最終配置：跨 seed 精度與 seed 0 效率</h3><div class="table-wrap"><table><thead><tr><th scope="col">組別／配置</th><th scope="col">Pixel AUROC</th><th scope="col">AUPRO@30%</th><th scope="col">推論 83 張 (s)</th><th scope="col">GPU 峰值 (MiB)</th><th scope="col">Bank (MiB)</th></tr></thead><tbody><tr><td>E00 · WRN50-2, L2+3, 10%, B32</td><td>98.4132%</td><td>93.9362%</td><td>1.738</td><td>5902.8</td><td>125.40</td></tr><tr><td>E16 · WRN50-2, L2, 10%, B4</td><td>98.7067%</td><td>95.8840%</td><td>1.037</td><td>754.6</td><td>41.80</td></tr><tr><td>E17 · WRN50-2, L2, 5%, B4</td><td>98.7034%</td><td>95.8461%</td><td>0.970</td><td>399.3</td><td>20.90</td></tr><tr><td>E18 · RN18, L2, 5%, B4</td><td>98.3036%</td><td>95.1444%</td><td>0.879</td><td>359.1</td><td>5.22</td></tr></tbody></table></div><p>各組三個 seed 的 Image AUROC 都是 100%。精度是 seed 0/1/2 等權平均；時間為 seed 0 三次平均，峰值為同組一致的 PyTorch max_memory_allocated。<a href="evidence/Anomalib/Experiment_05_Lightweight_PatchCore/cross_seed_accuracy.csv">跨 seed 資料</a> · <a href="evidence/Anomalib/Experiment_05_Lightweight_PatchCore/pareto_analysis.csv">Pareto 判定</a>。</p></section>
+<section id="discussion"><h2>Discussion｜結果解釋</h2><div class="writeups"><div class="panel"><h3>Batch size</h3><p>固定 backbone 在 eval/no_grad 下擷取特徵，batch 主要改變同時查詢 patch 數；固定 checkpoint 的效能變化不代表模型學習能力改變。train batch 變動可能引入浮點運算微差與 Coreset 選點差異。</p></div><div class="panel"><h3>Feature layers</h3><p>淺層較密的空間網格可能提升局部定位，但 L1+L2 每張 4096 patches 同時增大 P 與 M，距離矩陣成本平方級增加。L2 兼顧本資料定位與資源；不能拆出感受野、空間網格與特徵表示各自的因果效果。</p></div><div class="panel"><h3>Coreset ratio 與 backbone</h3><p>已驗證巢狀 Coreset 下，固定正常查詢的最小距離不會上升；但正常與異常分數都可能改變，排序與定位不必然單調改善。ResNet18 維度與卷積量較低，然而此實驗三組的 Coreset 選點數與投影維度相同，故建庫時間相近。權重預訓練配方也是 backbone 選擇的一部分。</p></div><div class="panel"><h3>限制與不確定性</h3><p>只使用 Bottle，候選在同一測試集探索後選定。三個 seed 僅反映固定切分的取樣穩定性，沒有獨立泛化驗證。所有 Image AUROC 100% 存在天花板效應；E18 污染定位與分數間距較弱。硬體及計時範圍限制效率結論。</p></div></div></section>
+<section id="learning"><h2>What I learned｜學習心得</h2><div class="columns"><div class="panel"><h3>Reading the code</h3><p>PatchCore 與一般監督式 CNN 訓練不同：固定特徵擷取器、建立正常特徵庫、執行最近鄰搜尋。追蹤 torch_model.py 的 generate_embedding、subsample_embedding、nearest_neighbors，能連結張量形狀與資源成本。</p></div><div class="panel"><h3>Interpreting the experiment</h3><p>比較模型應固定資料、計時口徑與隨機設定，並同時看定位精度、資源與失敗案例。重複量測和真實控制變因比只比較單一 AUROC 更能支持結論。</p></div></div></section>
+<section id="conclusion"><h2>Conclusion｜結論</h2><div class="note"><p>E16 跨 seed AUPRO 最高；E17 在平均 AUPRO 僅少 0.0379 個百分點的情況下，記憶庫減半，是本次 Bottle 資料上具平衡性的配置。E18 資源最省但污染定位較弱。這些發現屬於固定 Bottle 切分，後續需獨立資料驗證。</p></div></section>
+<section id="reproduce"><p class="eyebrow">Code</p><h2>Code and reproducibility｜重現與繳交檔案</h2><ol class="steps"><li>依 <a href="docs/REPRODUCE.md">重現說明</a> 建立 Python/CUDA 環境及下載 Bottle。</li><li>執行 baseline 建庫，再依序執行各實驗腳本。</li><li>新結果寫入 results/，歷史 evidence/ 保持不變。執行驗證腳本無需 GPU。</li></ol><pre><code>python scripts/verify_evidence.py
+# After preparing the environment and data:
+python scripts/anomalib_patchcore_baseline.py --output results/Anomalib/Bottle_PatchCore_Baseline_Verified
+bash scripts/run_anomalib_lightweight.sh results/Anomalib/Experiment_05_Rerun</code></pre><div class="panel resources"><h3>Submission materials</h3><ul><li><a href="README.md">GitHub README</a> · <a href="docs/REPORT.pdf">PDF report</a> · <a href="docs/REPORT.docx">Word report</a></li><li><a href="presentation/Anomalib_PatchCore_Presentation.pptx">Presentation slides (PPTX)</a></li><li><a href="references/README.md">Supporting papers and official PDF links</a></li><li><a href="docs/CODE_GUIDE.md">Source code index</a> · <a href="docs/REPRODUCE.md">Run instructions</a></li><li><a href="docs/SUBMISSION_CHECKLIST.md">Submission checklist</a> · Demo video: 尚未錄製，若課程另外要求需補充。</li></ul></div></section>
+<section id="references"><h2>References and individual contribution｜文獻與貢獻</h2><ol class="references"><li>Roth, K. et al. <a href="https://arxiv.org/abs/2106.08265">Towards Total Recall in Industrial Anomaly Detection</a>. CVPR 2022.</li><li>Bergmann, P. et al. <a href="https://openaccess.thecvf.com/content_CVPR_2019/html/Bergmann_MVTec_AD_--_A_Comprehensive_Real-World_Dataset_for_Unsupervised_Anomaly_CVPR_2019_paper.html">MVTec AD — A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection</a>. CVPR 2019.</li><li><a href="https://github.com/open-edge-platform/anomalib">Anomalib 官方原始碼</a> · <a href="https://anomalib.readthedocs.io/en/v2.2.0/markdown/guides/reference/models/image/patchcore.html">PatchCore v2.2.0 文檔</a></li><li><a href="references/README.md">完整參考文獻索引</a> · <a href="NOTICE.md">來源及授權</a>。</li></ol><div class="panel resources"><h3>My individual contribution</h3><p>本專題基於 Anomalib 官方 PatchCore 實作；本地專題新增 baseline 與通用實驗 CLI、批次重跑、容量預檢、診斷與彙整腳本。完成五項控制與組合實驗、保存實際分數及資源紀錄，並以原始碼追蹤與量測解釋變化。原模型演算法及預訓練 CNN 屬上游貢獻。各項程式和結果見 <a href="docs/CODE_GUIDE.md">程式索引</a> 與 <a href="README.md">實驗索引</a>。</p></div></section>
+<footer>EEB532 Pattern Recognition · <a href="https://isackf.github.io/oseeb310-final-report-page/">Report layout reference by Isack Farady</a> · MVTec AD figures: CC BY-NC-SA 4.0</footer></article></main>
+<script>
+const toggle=document.getElementById('menu-toggle'),nav=document.getElementById('report-nav');
+toggle.hidden=false;toggle.addEventListener('click',()=>{let c=nav.dataset.collapsed==='true';nav.dataset.collapsed=String(!c);toggle.setAttribute('aria-expanded',String(c));});
+</script></body></html>

@@ -1,0 +1,7 @@
+batch,smaller,larger,smaller_size,larger_size,shared_patches,is_ordered_prefix,sampled_queries_with_increase_gt_2e_5
+32,E11,E12,2140,10700,2140,True,0
+32,E11,E00,2140,21401,2140,True,0
+32,E11,E13,2140,42803,2140,True,0
+32,E12,E00,10700,21401,10700,True,0
+32,E12,E13,10700,42803,10700,True,0
+32,E00,E13,21401,42803,21401,True,0
