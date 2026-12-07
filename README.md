@@ -49,16 +49,3 @@ python scripts/verify_evidence.py
 
 報告亦提供 [HTML](index.html)、[PDF](docs/REPORT.pdf) 與 [PPTX](presentation/Anomalib_PatchCore_Presentation.pptx)。本專案為待發布的 GitHub 整理版，未推送至任何遠端。建立自己的空白 repository 後，將根目錄內容提交（先確認 NOTICE 與個人公開設定）。完整上傳指令見 [發布說明](docs/PUBLISH.md)。
 
-## 期末繳交檔案（依老師七項要求）
-
-| 要求 | 檔案或目錄 |
-|---|---|
-| 1. Final Project Report | [網頁報告（老師提供之模板）](index.html)、[PDF](docs/REPORT.pdf)、[Word](docs/REPORT.docx) |
-| 2. Reference Papers | [論文索引及官方 PDF](references/README.md)、已附 SimpleNet 論文 |
-| 3. Presentation Slides | [期末 PPTX](presentation/Anomalib_PatchCore_Presentation.pptx) |
-| 4. Source Code | [scripts/](scripts/)、[程式索引](docs/CODE_GUIDE.md) |
-| 5. Experimental Results | [evidence/Anomalib/](evidence/Anomalib/)：92 筆正式實驗量測及圖表 |
-| 6. README.md | 本檔案；[詳細重現方式](docs/REPRODUCE.md) |
-| 7. Supporting Files | [環境](environment/)、[資料集說明](datasets/bottle/)、[授權](NOTICE.md)、[繳交檢查清單](docs/SUBMISSION_CHECKLIST.md) |
-
-正式提交前須填入個人姓名與學號，確認論文 PDF、repository 可見權限與所有連結。老師的 HTML 報告模板已依本題目修改，開啟 index.html 即可瀏覽。若啟用 GitHub Pages，可另外提供網頁報告網址；期末繳交指定的是 repository 網址。
