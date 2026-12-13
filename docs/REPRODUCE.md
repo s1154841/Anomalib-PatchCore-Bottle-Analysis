@@ -1,6 +1,6 @@
 # 重現流程（WSL2 / Linux + CUDA）
 
-原實測：RTX 5070 Ti、Python 3.12.16、PyTorch 2.11.0+cu128、TorchVision 0.26.0+cu128、Anomalib 2.2.0、timm 1.0.31。原環境全套件版本保留於 environment/pip-freeze-original.txt。請先備妥 GPU 驅動、Python 3.12、bash、ripgrep（rg）。
+原實測：Python 3.12.16、PyTorch 2.11.0+cu128、TorchVision 0.26.0+cu128、Anomalib 2.2.0、timm 1.0.31。原環境全套件版本保留於 environment/pip-freeze-original.txt。請先備妥 GPU 驅動、Python 3.12、bash、ripgrep（rg）。
 
 從專案根目錄：
 
@@ -13,7 +13,25 @@ python -m pip install -r environment/requirements-anomalib-patchcore.txt
 python -c 'import torch, anomalib, timm; print(torch.__version__, torch.cuda.is_available())'
 ```
 
-下載 Bottle 並依 datasets/bottle/README.md 放置資料。第一次需連網取得 timm 權重（weight 名稱、revision 與 SHA-256 見 evidence/Anomalib/Experiment_04_Backbone/weights.json）；之後可設 HF_HUB_OFFLINE=1。確認所用版本及權重與歷史記錄一致。不同硬體、套件與核心可能有數值差；不保證逐值重現。
+## 資料集與預訓練權重
+
+本專案已包含完整的 MVTec AD Bottle 資料集，位於 `datasets/bottle/`，無須另外下載。
+
+資料集包含：
+
+- Training Images：209 張正常影像。
+- Testing Images：83 張影像（20 張正常、63 張異常）。
+- Ground Truth Masks：63 張異常區域遮罩。
+- 合計：355 張 PNG 影像及原始授權文件。
+
+資料集來源：https://www.mvtec.com/company/research/datasets/mvtec-ad
+
+資料集授權與使用說明見 `datasets/bottle/license.txt`、`datasets/bottle/readme.txt` 及 `datasets/bottle/README.md`。
+
+第一次執行需連網取得 timm 預訓練權重（weight 名稱、revision 與 SHA-256 見 `evidence/Anomalib/Experiment_04_Backbone/weights.json`）；完成權重下載後可設 `HF_HUB_OFFLINE=1`。
+
+確認所用版本及權重與歷史記錄一致。不同硬體、套件與核心可能造成數值差異，不保證逐值重現。
+
 
 ## 1. 先重建參考 baseline
 
@@ -45,4 +63,3 @@ bash scripts/run_anomalib_lightweight.sh results/Anomalib/Experiment_05_Rerun
 
 每次給尚未存在的輸出目錄。腳本先預檢並產生實驗結果、逐輪紀錄及比較圖。Exp1 固定 checkpoint-only 對照；Exp2 E09 batch32 曾因容量預檢跳過，其餘共同 batch2 執行；Exp3 高 ratio 要足夠顯存。若重跑環境差異造成基準一致性檢查失敗，先確認版本和權重，不要修改歷史結果來通過檢查。
 
-本次整理未重新跑 GPU 或重新安裝環境，只驗證公開整理檔案、語法和歷史結果。環境安裝命令依實測版本提供，尚未在全新機器實際安裝測試。
