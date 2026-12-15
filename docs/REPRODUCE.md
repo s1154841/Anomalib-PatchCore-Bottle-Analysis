@@ -1,8 +1,10 @@
-# 重現流程（WSL2 / Linux + CUDA）
+[English](REPRODUCE.md) / [繁體中文](REPRODUCE_ZH.md)
 
-原實測：Python 3.12.16、PyTorch 2.11.0+cu128、TorchVision 0.26.0+cu128、Anomalib 2.2.0、timm 1.0.31。原環境全套件版本保留於 environment/pip-freeze-original.txt。請先備妥 GPU 驅動、Python 3.12、bash、ripgrep（rg）。
+# Reproduction Procedure (WSL2 / Linux + CUDA)
 
-從專案根目錄：
+The original measurements used Python 3.12.16, PyTorch 2.11.0+cu128, TorchVision 0.26.0+cu128, Anomalib 2.2.0 and timm 1.0.31. The complete list of original package versions is in environment/pip-freeze-original.txt. Install GPU drivers, Python 3.12, bash and ripgrep (rg) first.
+
+Run these commands from the project root.
 
 ```bash
 python -m venv .venvs/anomalib-patchcore
@@ -13,36 +15,36 @@ python -m pip install -r environment/requirements-anomalib-patchcore.txt
 python -c 'import torch, anomalib, timm; print(torch.__version__, torch.cuda.is_available())'
 ```
 
-## 資料集與預訓練權重
+## Dataset and pretrained weights
 
-本專案已包含完整的 MVTec AD Bottle 資料集，位於 `datasets/bottle/`，無須另外下載。
+This repository includes the complete Bottle category of the MVTec AD dataset, located in `datasets/bottle/`. It contains training images, test images, and ground truth masks for anomalous regions. Users can reproduce the experiments after downloading or cloning this repository without downloading the Bottle dataset separately.
 
-資料集包含：
+The dataset contains the following files.
 
-- Training Images：209 張正常影像。
-- Testing Images：83 張影像（20 張正常、63 張異常）。
-- Ground Truth Masks：63 張異常區域遮罩。
-- 合計：355 張 PNG 影像及原始授權文件。
+- **Training images** — 209 normal images.
+- **Test images** — 83 images (20 normal and 63 anomalous).
+- **Ground-truth masks** — 63 masks of anomalous regions.
+- **Total** — 355 PNG images plus the original license documentation.
 
-資料集來源：https://www.mvtec.com/company/research/datasets/mvtec-ad
+[Dataset source](https://www.mvtec.com/company/research/datasets/mvtec-ad)
 
-資料集授權與使用說明見 `datasets/bottle/license.txt`、`datasets/bottle/readme.txt` 及 `datasets/bottle/README.md`。
+See `datasets/bottle/license.txt`, `datasets/bottle/readme.txt` and `datasets/bottle/README.md` for licensing and usage instructions.
 
-第一次執行需連網取得 timm 預訓練權重（weight 名稱、revision 與 SHA-256 見 `evidence/Anomalib/Experiment_04_Backbone/weights.json`）；完成權重下載後可設 `HF_HUB_OFFLINE=1`。
+The first run requires internet access to download the pretrained timm weights. See `evidence/Anomalib/Experiment_04_Backbone/weights.json` for weight names, revisions and SHA-256 hashes. After downloading the weights, you can set `HF_HUB_OFFLINE=1`.
 
-確認所用版本及權重與歷史記錄一致。不同硬體、套件與核心可能造成數值差異，不保證逐值重現。
+Check that the versions and weights match the historical records. Differences in hardware, packages and kernels may cause numerical variation. Exact numerical reproduction is not guaranteed.
 
 
-## 1. 先重建參考 baseline
+## 1. Rebuild the reference baseline first
 
 ```bash
 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 python -u scripts/anomalib_patchcore_baseline.py --output results/Anomalib/Bottle_PatchCore_Baseline_Verified
 cmp results/Anomalib/Bottle_PatchCore_Baseline_Verified/manifest.csv evidence/Anomalib/Bottle_PatchCore_Baseline_Verified/manifest.csv
 ```
 
-這會產生後續腳本需要的 patchcore.pt、raw_maps.npz 與 manifest.csv。勿直接以歷史 evidence 替代，因為大型檔案未附。資料路徑與清單不同會被 CLI 拒絕。
+This generates patchcore.pt, raw_maps.npz and manifest.csv for subsequent scripts. Historical evidence alone cannot replace this step because the large files are omitted. The CLI rejects data paths that differ from the manifest.
 
-## 2. 單次 E17（最小驗證流程）
+## 2. Run E17 once for minimal verification
 
 ```bash
 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 python -u scripts/anomalib_patchcore_experiment.py \
@@ -51,7 +53,7 @@ OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 python -u scripts/anomalib_patchcore_experim
   --seed 0 --output-dir results/Anomalib/E17_Single_Rerun
 ```
 
-## 3. 依序重跑五項控制變因
+## 3. Rerun the five controlled experiments in sequence
 
 ```bash
 bash scripts/run_anomalib_batch_size.sh results/Anomalib/Experiment_01_Rerun
@@ -61,5 +63,5 @@ bash scripts/run_anomalib_backbone.sh results/Anomalib/Experiment_04_Rerun
 bash scripts/run_anomalib_lightweight.sh results/Anomalib/Experiment_05_Rerun
 ```
 
-每次給尚未存在的輸出目錄。腳本先預檢並產生實驗結果、逐輪紀錄及比較圖。Exp1 固定 checkpoint-only 對照；Exp2 E09 batch32 曾因容量預檢跳過，其餘共同 batch2 執行；Exp3 高 ratio 要足夠顯存。若重跑環境差異造成基準一致性檢查失敗，先確認版本和權重，不要修改歷史結果來通過檢查。
+Use a new output directory that does not yet exist for each run. The scripts perform preflight checks, then generate experiment results, per-run logs and comparison plots. Exp1 uses a fixed checkpoint for the checkpoint-only comparison. In Exp2, the capacity check skipped E09 at batch size 32. The common comparison used batch size 2. High ratios in Exp3 require sufficient GPU memory. If environmental differences cause a baseline consistency check to fail, verify versions and weights first. Never edit historical results to pass the check.
 

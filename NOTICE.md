@@ -1,7 +1,11 @@
+[English](NOTICE.md) / [繁體中文](NOTICE_ZH.md)
+
 # Attribution and usage
 
-研究使用官方 Anomalib 2.2.0（https://github.com/open-edge-platform/anomalib）及 timm 1.0.31。未重新分發第三方套件原始碼或權重。原始自建實驗腳本的權利由其作者保留；本整理版不擅自指定軟體開源授權。
+This study uses the official Anomalib 2.2.0 release (https://github.com/open-edge-platform/anomalib) and timm 1.0.31. No third-party package source code or weights are redistributed. The authors retain the rights to their original experiment scripts. This edition assigns no open-source software license.
 
-MVTec AD 來源：MVTec Software GmbH，https://www.mvtec.com/company/research/datasets/mvtec-ad 。MVTec AD 資料依 CC BY-NC-SA 4.0 授權（詳見 datasets/bottle/license.txt）。evidence 中含以原始 Bottle 影像與遮罩生成之熱圖／圖像疊圖，圖像素材及其改作依原 CC BY-NC-SA 4.0 條件提供，僅供非商業用途、需保留 attribution 與相同授權。沒有完整資料集或模型權重。
+MVTec Software GmbH provides MVTec AD at https://www.mvtec.com/company/research/datasets/mvtec-ad under CC BY-NC-SA 4.0 (see datasets/bottle/license.txt). The evidence directory contains heatmaps and overlays generated from the original Bottle images and masks. The images and adaptations remain subject to the original CC BY-NC-SA 4.0 terms, which require noncommercial use, attribution and sharing under the same license. Model weights are excluded.
 
-PatchCore 方法：K. Roth et al., Towards Total Recall in Industrial Anomaly Detection, CVPR 2022, https://arxiv.org/abs/2106.08265 。
+This repository includes the complete Bottle category of the MVTec AD dataset, located in `datasets/bottle/`. It contains training images, test images, and ground truth masks for anomalous regions. Users can reproduce the experiments after downloading or cloning this repository without downloading the Bottle dataset separately.
+
+The PatchCore method is described in K. Roth et al., Towards Total Recall in Industrial Anomaly Detection, CVPR 2022, https://arxiv.org/abs/2106.08265 .

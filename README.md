@@ -1,51 +1,55 @@
-# Anomalib PatchCore：Bottle 工業瑕疵偵測與輕量化
+[English](README.md) / [繁體中文](README_ZH.md)
 
-圖形識別期末專題。基於 [Anomalib 2.2.0](https://github.com/open-edge-platform/anomalib) 官方 PatchCore，固定 MVTec AD Bottle 資料切分，研究 Batch Size、Feature Layers、Coreset Sampling Ratio 與 Backbone 對瑕疵定位及資源使用的影響，再比較輕量配置。
+# Industrial Defect Detection on Bottles with Anomalib PatchCore and Lightweight Configurations
 
-## 主要結果
+This Pattern Recognition final project uses the official PatchCore implementation in [Anomalib 2.2.0](https://github.com/open-edge-platform/anomalib). With a fixed MVTec AD Bottle split, we examine how batch size, feature layers, coreset sampling ratio and backbone affect defect localization and resource use, then compare lightweight configurations.
 
-| 組別 | Backbone | Layers | Coreset | Eval batch | Image AUROC | Pixel AUROC | AUPRO@30% | 推論 83 張 (s) | 推論峰值 (MiB) | Bank (MiB) |
+## Main results
+
+| Configuration | Backbone | Layers | Coreset | Eval batch | Image AUROC | Pixel AUROC | AUPRO@30% | Inference on 83 images (s) | Peak GPU memory during inference (MiB) | Bank (MiB) |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | E00 | WideResNet50-2 | 2+3 | 10% | 32 | 100% | 98.4132% | 93.9362% | 1.738 | 5902.8 | 125.40 |
 | E16 | WideResNet50-2 | 2 | 10% | 4 | 100% | 98.7067% | 95.8840% | 1.037 | 754.6 | 41.80 |
 | **E17** | WideResNet50-2 | 2 | 5% | 4 | 100% | 98.7034% | 95.8461% | 0.970 | 399.3 | 20.90 |
 | E18 | ResNet18 | 2 | 5% | 4 | 100% | 98.3036% | 95.1444% | 0.879 | 359.1 | 5.22 |
 
-精度為 seed 0/1/2 等權平均；時間與資源採 seed 0 三輪。E17 相對 E00 提升 1.9099 個百分點 AUPRO，GPU 峰值降低 93.24%，推論時間降低 44.17%。不宣稱對未見類別泛化。
+Accuracy metrics are equally weighted means across seeds 0/1/2. Timing and resource measurements use three runs with seed 0. Relative to E00, E17 increased AUPRO by 1.9099 percentage points, reduced peak GPU memory by 93.24% and reduced inference time by 44.17%. We make no claims about generalization to unseen categories.
 
 ![Accuracy/efficiency tradeoff](evidence/Anomalib/Experiment_05_Lightweight_PatchCore/accuracy_efficiency_tradeoff.png)
 
-## 實驗索引
+## Experiment index
 
-| 實驗 | 控制變因 | 結果 |
+| Experiment | Factor under study | Results |
 |---|---|---|
-| Baseline | 預設 PatchCore | [metrics](evidence/Anomalib/Bottle_PatchCore_Baseline_Verified/metrics.csv) |
+| Baseline | Default PatchCore | [metrics](evidence/Anomalib/Bottle_PatchCore_Baseline_Verified/metrics.csv) |
 | 1 | Batch size | [summary](evidence/Anomalib/Experiment_01_Batch_Size/summary.csv) |
 | 2 | Feature layers | [summary](evidence/Anomalib/Experiment_02_Feature_Layers/summary.csv) |
 | 3 | Coreset | [summary](evidence/Anomalib/Experiment_03_Coreset_Ratio/summary.csv) |
 | 4 | Backbone | [summary](evidence/Anomalib/Experiment_04_Backbone/summary.csv) |
 | 5 | Lightweight | [summary](evidence/Anomalib/Experiment_05_Lightweight_PatchCore/summary.csv) |
 
-92 筆歷史有效量測（Exp1:24、Exp2:27、Exp3:12、Exp4:9、Exp5:20）另有 Exp2 三筆容量預檢跳過。診斷重放另列，並非正式新增 trials。歷史證據與新重跑結果隔離；不包含 checkpoint、raw_maps.npz、完整資料集和套件快照。
+The historical records include 92 valid measurements (Exp1:24, Exp2:27, Exp3:12, Exp4:9, Exp5:20). Capacity checks skipped three additional runs in Exp2. Diagnostic replays are listed separately and excluded from the formal trial count. Historical evidence is kept separate from new runs. The package excludes checkpoints, raw_maps.npz and package snapshots.
 
-## 開始使用
+## Getting started
 
-- [環境與完整重現指令](docs/REPRODUCE.md)
-- [原始碼對照及參數修改](docs/CODE_GUIDE.md)
-- [期末研究報告](docs/REPORT.md)
-- [來源與授權](NOTICE.md)
+This repository includes the complete Bottle category of the MVTec AD dataset, located in `datasets/bottle/`. It contains training images, test images, and ground truth masks for anomalous regions. Users can reproduce the experiments after downloading or cloning this repository without downloading the Bottle dataset separately.
 
-## 限制
+- [Environment setup and complete reproduction commands](docs/REPRODUCE.md)
+- [Source code and parameter settings](docs/CODE_GUIDE.md)
+- [Final research report](docs/REPORT.md)
+- [Sources and licensing](NOTICE.md)
 
-209 張正常訓練圖與固定 83 張測試圖；標籤與遮罩只參與評估，但候選配置由同一測試集探索而來，因此存在測試集導向模型選擇。三個 seed 不能代替獨立測試。
+## Limitations
 
-## 離線核對與 GitHub 發布
+We used 209 normal training images and a fixed set of 83 test images. Labels and masks were used only for evaluation. Exploring candidate configurations on the same test set introduced test-set bias into model selection. Three seeds cannot replace independent testing.
 
-不須 GPU 即可驗證封裝資料：
+## Offline verification and publication on GitHub
+
+Run the following command to verify the packaged data without a GPU.
 
 ```bash
 python scripts/verify_evidence.py
 ```
 
-報告亦提供 [HTML](index.html)、[PDF](docs/REPORT.pdf) 與 [PPTX](presentation/Anomalib_PatchCore_Presentation.pptx)。本專案為待發布的 GitHub 整理版，未推送至任何遠端。建立自己的空白 repository 後，將根目錄內容提交（先確認 NOTICE 與個人公開設定）。完整上傳指令見 [發布說明](docs/PUBLISH.md)。
+The report is also available in [HTML](index.html). This edition was prepared for publication on GitHub and has yet to be pushed to any remote. Create an empty repository, review NOTICE and your personal visibility settings, then commit the contents of the project root. See the [publishing guide in Traditional Chinese](docs/PUBLISH.md) for complete upload commands.
 
