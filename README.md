@@ -50,6 +50,3 @@ Run the following command to verify the packaged data without a GPU.
 ```bash
 python scripts/verify_evidence.py
 ```
-
-The report is also available in [HTML](index.html). This edition was prepared for publication on GitHub and has yet to be pushed to any remote. Create an empty repository, review NOTICE and your personal visibility settings, then commit the contents of the project root. See the [publishing guide in Traditional Chinese](docs/PUBLISH.md) for complete upload commands.
-

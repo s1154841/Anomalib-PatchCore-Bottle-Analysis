@@ -51,4 +51,3 @@
 python scripts/verify_evidence.py
 ```
 
-報告亦提供 [HTML](index_zh.html)。本專案為待發布的 GitHub 整理版，未推送至任何遠端。建立自己的空白 repository 後，將根目錄內容提交（先確認 NOTICE 與個人公開設定）。完整上傳指令見 [發布說明](docs/PUBLISH.md)。
