@@ -50,3 +50,9 @@ Run the following command to verify the packaged data without a GPU.
 ```bash
 python scripts/verify_evidence.py
 ```
+## 🌐 Project Website
+
+View the full interactive project report, including methodology, experimental results, figures, and discussion.
+
+- [English Version](https://s1154841.github.io/Anomalib-PatchCore-Bottle-Analysis/)
+- [繁體中文版](https://s1154841.github.io/Anomalib-PatchCore-Bottle-Analysis/index_zh.html)

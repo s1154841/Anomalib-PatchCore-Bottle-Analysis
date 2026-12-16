@@ -50,4 +50,9 @@
 ```bash
 python scripts/verify_evidence.py
 ```
+## 🌐 專題展示網站
 
+完整專題報告包含研究方法、實驗結果、視覺化圖表與分析討論。
+
+- [繁體中文版](https://s1154841.github.io/Anomalib-PatchCore-Bottle-Analysis/index_zh.html)
+- [English Version](https://s1154841.github.io/Anomalib-PatchCore-Bottle-Analysis/)
